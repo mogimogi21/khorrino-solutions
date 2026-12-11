@@ -577,9 +577,14 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:none}
 .csum dd{margin:var(--s1) 0 0;font-size:15px;line-height:1.55}
 @media (max-width:960px){.csum{grid-template-columns:1fr}}
 
+/* career rows carry date ranges: wider date column on desktop */
+@media (min-width:721px){.career .ev{grid-template-columns:72px 32px minmax(0,1fr)}.career.trace::before{left:87px}}
+
 /* cases owned, under the About text */
 .owned{margin-top:var(--s8)}
-.owned .tags{margin-top:var(--s3)}
+.owned-l{list-style:none;margin:var(--s3) 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--s6)}
+.owned-l li{padding:var(--s2) 0;border-top:1px solid var(--line);font-size:15px;line-height:1.45}
+@media (max-width:560px){.owned-l{grid-template-columns:1fr}}
 
 /* responsive */
 @media (max-width:960px){
@@ -816,27 +821,27 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:none}
   <div class="wrap">
     <div class="sec-h">
       <p class="label">About</p>
-      <h2 id="about-h" class="rv">Eight years of online orders, from both sides.</h2>
+      <h2 id="about-h" class="rv">Support for online stores, from someone who has sold online since 2018.</h2>
     </div>
     <div class="about-grid">
       <div>
-        <p class="about-p rv">I’ve sold online since 2018, through my own Shopify, Etsy and print-on-demand stores: about 7,700 products across two marketplaces. I spent almost three years at Fourthwall, a US creator-commerce platform, where I was promoted to Product Listing Manager and coordinated that team.</p>
-        <p class="about-note rv">I’ve owned listing, stock, claim, return and wrong-shipment cases, working with manufacturers, Printful and internal teams until each was closed. I documented recurring issues and trained teammates on consistent criteria. Today I build support automations and AI agents myself, writing the code with AI.</p>
+        <p class="about-p rv">I set up and run customer support for online stores, including the automations and AI agents behind it, and I own the cases a bot can’t close: wrong shipments, manufacturer errors, claims and returns. I’ve handled them from both sides: as a seller since 2018, and for almost three years at Fourthwall, a US creator-commerce platform, where I was promoted to Product Listing Manager and coordinated the listing team.</p>
+        <p class="about-note rv">Along the way I made about 7,700 sales across two print-on-demand marketplaces, worked with manufacturers, Printful and internal teams until errors were resolved, and trained teammates to handle recurring cases the same way. I don’t replace your helpdesk. Warehouse and money decisions, refunds included, stay with your team; my job is making sure each case reaches the right person and gets closed.</p>
 
-        <p class="about-note rv">I work with online stores, international brands included. Small stores are a good place to start, not a requirement. This site is in English for now; Spanish and Italian versions are coming. They are site versions, not a list of support languages.</p>
-        <div class="owned rv"><p class="label">Cases I’ve owned</p><ul class="tags"><li>Wrong and damaged shipments</li><li>Claims and returns, including Reveni</li><li>Manufacturer errors, to closure</li><li>Listing, variant and stock fixes</li><li>Booking and ticket discrepancies</li><li>Team processes and training</li><li>Custom support automations</li></ul></div>
+        <p class="about-note rv">I work with online stores of any size. I handle support in English and Spanish.</p>
+        <div class="owned rv"><p class="label">What I own</p><ul class="owned-l"><li>Wrong shipments</li><li>Claims and returns</li><li>Manufacturer errors, until they’re fixed</li><li>Listing, variant and stock fixes</li><li>Team processes and training</li><li>Support automations and AI agents</li></ul></div>
       </div>
       <div class="rv">
         <p class="label career-h">Background</p>
         <ol class="trace career" aria-label="Career timeline">
-          <li class="ev own"><span class="t">2026</span><span class="node" aria-hidden="true"></span><div class="bd"><span class="w">Independent · Madrid</span><p>Khorrino Solutions: support operations for online stores</p><p class="ev-note">Support setups in Gorgias and Zendesk, AI agents, and automations with n8n, Make, Zapier and my own code.</p></div></li>
-          <li class="ev"><span class="t">2026</span><span class="node" aria-hidden="true"></span><div class="bd"><span class="w">Fever · Madrid</span><p>Sales Operations, back office</p><p class="ev-note">Investigated booking and ticket discrepancies and coordinated fixes across teams until each was resolved.</p></div></li>
-          <li class="ev"><span class="t">2022</span><span class="node" aria-hidden="true"></span><div class="bd"><span class="w">Fourthwall · Remote, US</span><p>Product Listing team, promoted to Product Listing Manager</p><p class="ev-note">Owned creator and customer cases end to end, worked with manufacturers and Printful on errors, and trained teammates on shared criteria.</p></div></li>
-          <li class="ev"><span class="t">2018</span><span class="node" aria-hidden="true"></span><div class="bd"><span class="w">My own stores · 8+ years</span><p>Shopify, Etsy and print-on-demand marketplaces</p><p class="ev-note">Ran products, catalog, customer service, returns and damaged shipments; about 7,700 products sold.</p></div></li>
+          <li class="ev own"><span class="t">2026–now</span><span class="node" aria-hidden="true"></span><div class="bd"><span class="w">Independent · Madrid</span><p>Khorrino Solutions: support operations for online stores</p><p class="ev-note">Support setups in Gorgias and Zendesk, AI agents, and automations with n8n, Make, Zapier and my own code, written with AI.</p></div></li>
+          <li class="ev"><span class="t">2026</span><span class="node" aria-hidden="true"></span><div class="bd"><span class="w">Fever · Madrid</span><p>Sales Operations (bookings and ticketing)</p><p class="ev-note">Investigated booking and ticket discrepancies.</p></div></li>
+          <li class="ev"><span class="t">2022–24</span><span class="node" aria-hidden="true"></span><div class="bd"><span class="w">Fourthwall (US) · Remote</span><p>Product Listing team, promoted to Product Listing Manager</p><p class="ev-note">Handled creator and customer cases end to end, worked with manufacturers and Printful on errors, and trained teammates to handle recurring cases the same way.</p></div></li>
+          <li class="ev"><span class="t">2018–now</span><span class="node" aria-hidden="true"></span><div class="bd"><span class="w">My own stores</span><p>Shopify, Etsy and print-on-demand marketplaces</p><p class="ev-note">Ran the catalog, customer service, returns and wrong shipments; about 7,700 sales.</p></div></li>
         </ol>
       </div>
     </div>
-    <p class="tools-line rv">Tools I work with include Zendesk, Gorgias, Shopify, HubSpot and Slack.</p>
+    <p class="tools-line rv">Tools I work with include Zendesk, Gorgias, Shopify, Reveni, HubSpot and Slack.</p>
   </div>
 </section>
 
