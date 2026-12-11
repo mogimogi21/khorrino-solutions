@@ -584,6 +584,11 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:none}
 .owned{margin-top:var(--s8)}
 .owned-l{list-style:none;margin:var(--s3) 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--s6)}
 .owned-l li{padding:var(--s2) 0;border-top:1px solid var(--line);font-size:15px;line-height:1.45}
+.reviews{margin-top:var(--s8)}
+.reviews-l{list-style:none;margin:var(--s3) 0 0;padding:0;display:grid;gap:var(--s5)}
+.reviews-l figure{margin:0}
+.reviews-l blockquote{margin:0;padding-left:var(--s4);border-left:2px solid var(--accent,var(--line-strong));font-size:17px;line-height:1.5}
+.reviews-l figcaption{margin-top:var(--s2);padding-left:var(--s4);font-family:var(--mono);font-size:12px;color:var(--ink-muted)}
 @media (max-width:560px){.owned-l{grid-template-columns:1fr}}
 
 /* responsive */
@@ -831,13 +836,14 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:none}
 
         <p class="about-note rv">I work from Madrid (CET), in English and Spanish.</p>
         <div class="owned rv"><p class="label">What I own</p><ul class="owned-l"><li>Wrong shipments</li><li>Claims and returns</li><li>Manufacturer errors, until they’re fixed</li><li>Listing and variant fixes</li><li>Print and embroidery file fixes</li><li>Support automations and AI agents</li></ul></div>
+        <div class="reviews rv"><p class="label">Client reviews on Upwork</p><ul class="reviews-l"><li><figure><blockquote>“Miguel was part of our team for over 2 years. He was trusted and went above and beyond for the team. Did great work.”</blockquote><figcaption>Product Listings Manager contract · 2022–2024</figcaption></figure></li><li><figure><blockquote>“Professional, reliable and transparent.”</blockquote><figcaption>Store audit · 2025</figcaption></figure></li></ul></div>
       </div>
       <div class="rv">
         <p class="label career-h">Background</p>
         <ol class="trace career" aria-label="Career timeline">
           <li class="ev own"><span class="t">2026–now</span><span class="node" aria-hidden="true"></span><div class="bd"><span class="w">Independent · Madrid</span><p>Khorrino Solutions: support operations for online stores</p><p class="ev-note">Support setups in Gorgias and Zendesk, AI agents, and automations with n8n, Make, Zapier and my own code, written with AI.</p></div></li>
           <li class="ev"><span class="t">2026</span><span class="node" aria-hidden="true"></span><div class="bd"><span class="w">Fever · Madrid</span><p>Sales Operations (bookings and ticketing)</p><p class="ev-note">Investigated booking and ticket discrepancies.</p></div></li>
-          <li class="ev"><span class="t">2022–24</span><span class="node" aria-hidden="true"></span><div class="bd"><span class="w">Fourthwall (US) · Remote</span><p>Product Listing team, promoted to Product Listing Manager</p><p class="ev-note">Coordinated a team of three. Handled creator and customer cases end to end and worked with manufacturers and Printful until errors were resolved.</p></div></li>
+          <li class="ev"><span class="t">2022–24</span><span class="node" aria-hidden="true"></span><div class="bd"><span class="w">Fourthwall (US) · Remote</span><p>Product Listing team, promoted to Product Listing Manager</p><p class="ev-note">Coordinated a team of three. Handled creator and customer cases end to end and worked with manufacturers and Printful until errors were resolved. Over 5,900 hours logged.</p></div></li>
           <li class="ev"><span class="t">2018–now</span><span class="node" aria-hidden="true"></span><div class="bd"><span class="w">My own stores</span><p>Shopify, Etsy and print-on-demand marketplaces</p><p class="ev-note">Ran the catalog, customer service, returns and wrong shipments; about 7,700 sales on two print-on-demand marketplaces.</p></div></li>
         </ol>
       </div>
