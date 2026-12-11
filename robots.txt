@@ -1,0 +1,38 @@
+# Khorrino Solutions · robots.txt
+# Search and answer engines may read the site, so it can appear in their results.
+# Bots used only to train AI models are blocked. Appearing in search and allowing
+# training are separate decisions; allowing search does not guarantee a citation.
+
+# OpenAI: ChatGPT search and user-requested fetches
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic: Claude search and user-requested fetches
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+Allow: /
+
+# Perplexity: search index and user-requested fetches
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+
+# Classic search engines (Google AI Overviews use Googlebot; Copilot uses Bing)
+User-agent: Googlebot
+User-agent: Bingbot
+Allow: /
+
+# Training-only crawlers: blocked
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: CCBot
+User-agent: Applebot-Extended
+Disallow: /
+
+# Everyone else. Google-Extended stays allowed on purpose: besides training, it
+# also controls whether Gemini can use the site to ground its answers.
+User-agent: *
+Allow: /
+
+Sitemap: https://kuraness.com/sitemap.xml
