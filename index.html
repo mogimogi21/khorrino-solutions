@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Khorrino Solutions · Support operations for online stores</title>
-<meta name="description" content="Khorrino Solutions is a one-person support-operations service by Miguel López for online stores. I work inside your existing helpdesk.">
+<title>Khorrino Solutions · Customer service and cybersecurity</title>
+<meta name="description" content="Khorrino Solutions, by Miguel López: customer service and support operations for online stores, and cybersecurity services for small businesses. Each can be hired on its own.">
 <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#141517" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Khorrino Solutions · Support operations for online stores">
-<meta property="og:description" content="A one-person support-operations service by Miguel López. I work inside your existing helpdesk.">
+<meta property="og:title" content="Khorrino Solutions · Customer service and cybersecurity">
+<meta property="og:description" content="Khorrino Solutions, by Miguel López: customer service and support operations for online stores, and cybersecurity services for small businesses. Each can be hired on its own.">
 <meta property="og:url" content="https://kuraness.com/">
 <meta property="og:site_name" content="Khorrino Solutions">
 <meta property="og:locale" content="en_US">
@@ -18,7 +18,7 @@
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://kuraness.com/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<script>(function(){var r=document.documentElement;r.classList.add('js');if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))r.classList.add('scenes');try{var s=localStorage.getItem('ks-theme');if(s==='light'||s==='dark')r.setAttribute('data-theme',s)}catch(e){}})();</script>
+<script>(function(){var r=document.documentElement;r.classList.add('js');try{var s=localStorage.getItem('ks-theme');if(s==='light'||s==='dark')r.setAttribute('data-theme',s)}catch(e){}})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Michroma&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -627,566 +627,103 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:none}
   .tk-in{padding:var(--s4)}
   .tk-bar{padding:var(--s3) var(--s4)}
 }
+
+/* entry and cybersecurity pages */
+.top .sp{flex:1}
+.gate{min-height:calc(100svh - 73px);display:flex;flex-direction:column;justify-content:center;padding-top:var(--s16);padding-bottom:var(--s16)}
+.gate h1{font-size:clamp(36px,5.4vw,72px);line-height:1.02;letter-spacing:-.04em;max-width:16ch;text-wrap:balance}
+.gate .sub{margin-top:var(--s6);max-width:56ch;color:var(--ink-muted);font-size:18px;line-height:1.55}
+.paths{list-style:none;margin:var(--s12) 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s6)}
+.paths a{display:flex;flex-direction:column;height:100%;padding:var(--s8) var(--s6);border:1px solid var(--line-strong);border-radius:4px;color:var(--ink);text-decoration:none;background:var(--surface-raised);transition:border-color .2s ease,transform .2s ease}
+.paths a:hover,.paths a:focus-visible{border-color:var(--gold);transform:translateY(-2px)}
+.paths .n{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--ink-muted)}
+.paths h2{margin-top:var(--s4);font-size:clamp(26px,2.8vw,36px);line-height:1.1;letter-spacing:-.03em}
+.paths .k{margin-top:var(--s2);font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold-ink)}
+.paths p{margin-top:var(--s4);color:var(--ink-muted);font-size:16px;line-height:1.55;max-width:44ch}
+.paths .go{margin-top:auto;padding-top:var(--s6);display:inline-flex;align-items:center;gap:var(--s2);font-size:15px;color:var(--ink)}
+.paths .go svg{width:12px;height:12px}
+.gate .note{margin-top:var(--s6);font-size:14px;color:var(--ink-muted)}
+.page-h{padding-top:var(--s16);padding-bottom:var(--s12)}
+.page-h h1{font-size:clamp(36px,5.4vw,72px);line-height:1.02;letter-spacing:-.04em;max-width:16ch;text-wrap:balance}
+.page-h .sub{margin-top:var(--s6);max-width:60ch;color:var(--ink-muted);font-size:19px;line-height:1.55}
+.page-h .label{display:block;margin-bottom:var(--s4)}
+.fit-p{font-size:clamp(18px,1.6vw,21px);line-height:1.55;max-width:60ch;color:var(--ink)}
+.svc-l{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s8)}
+.svc-l li{border-top:1px solid var(--line-strong);padding-top:var(--s4)}
+.svc-l h3{margin:var(--s2) 0 var(--s3);font-size:clamp(20px,1.9vw,24px);line-height:1.25;letter-spacing:-.01em}
+.svc-l p{margin:0;font-size:16px;line-height:1.55;max-width:52ch}
+.soon{margin-top:var(--s8);font-size:14px;color:var(--ink-muted)}
+.about-s{font-size:18px;line-height:1.6;max-width:60ch}
+@media (max-width:720px){.paths,.svc-l{grid-template-columns:1fr}.gate{min-height:0;padding-top:var(--s12);padding-bottom:var(--s12)}}
+
+/* split intro: two halves, one door each */
+.intro{display:flex;min-height:calc(100svh - 73px);box-sizing:border-box;border-top:1px solid var(--line)}
+.half{position:relative;flex:1 1 0;min-width:0;display:flex;flex-direction:column;justify-content:flex-start;padding:clamp(48px,12vh,144px) clamp(24px,6vw,96px) var(--s16);text-decoration:none;transition:flex-grow .7s cubic-bezier(.2,.7,.2,1)}
+.half:hover,.half:focus-visible{flex-grow:1.35}
+.half:focus-visible{outline-offset:-6px}
+.h-cs{background:var(--surface);color:var(--ink)}
+.h-cy{background:var(--graphite);color:var(--on-graphite)}
+.h-cy:focus-visible{outline-color:var(--gold)}
+.h-cy::before{content:"";position:absolute;left:-7px;top:50%;width:13px;height:13px;margin-top:-6.5px;transform:rotate(45deg);background:var(--gold);z-index:1}
+.half .n{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--ink-muted)}
+.h-cy .n{color:var(--on-graphite-muted)}
+.half h2{margin-top:var(--s6);font-size:clamp(44px,6.4vw,96px);line-height:.98;letter-spacing:-.05em;font-weight:500;color:inherit}
+.half h2 span{display:block}
+.half .k{margin-top:var(--s4);font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold-ink)}
+.h-cy .k{color:var(--gold)}
+.half p{margin-top:var(--s6);max-width:40ch;font-size:17px;line-height:1.55;color:var(--ink-muted)}
+.h-cy p{color:var(--on-graphite-muted)}
+.half .go{margin-top:var(--s8);display:inline-flex;align-items:center;gap:var(--s3);font-weight:500;font-size:16px;color:inherit}
+.half .go .t{text-decoration:underline;text-underline-offset:6px;text-decoration-color:var(--gold)}
+.half .go svg{width:14px;height:14px;transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.half:hover .go svg,.half:focus-visible .go svg{transform:translateX(5px)}
+.half .aside{position:absolute;left:clamp(24px,6vw,96px);right:var(--s6);bottom:var(--s8);font-size:14px;color:var(--on-graphite-muted)}
+@media (prefers-reduced-motion:no-preference){
+  .h-cs>*{animation:inL .8s cubic-bezier(.2,.7,.2,1) both}
+  .h-cy>*{animation:inR .8s cubic-bezier(.2,.7,.2,1) both}
+  .half>*:nth-child(2){animation-delay:.06s}.half>*:nth-child(3){animation-delay:.12s}.half>*:nth-child(4){animation-delay:.18s}.half>*:nth-child(5){animation-delay:.24s}.half>*:nth-child(6){animation-delay:.3s}
+  .h-cy::before{animation:gem .7s cubic-bezier(.2,.7,.2,1) .35s both}
+  @keyframes inL{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:none}}
+  @keyframes inR{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
+  @keyframes gem{from{transform:rotate(45deg) scale(0)}to{transform:rotate(45deg) scale(1)}}
+}
+@media (max-width:720px){
+  .intro{min-height:calc(100svh - 73px)}
+  .half{padding:var(--s12) var(--s4) var(--s8);justify-content:center}
+  .half:hover,.half:focus-visible{flex-grow:1}
+  .half h2{margin-top:var(--s3);font-size:clamp(26px,8.4vw,40px);letter-spacing:-.045em}
+  .half .k{font-size:10px;line-height:1.5;letter-spacing:.04em}
+  .half p{display:none}
+  .half .go{margin-top:var(--s6);font-size:15px}
+  .half .go .lg{display:none}
+  .half .aside{position:static;margin-top:var(--s4);font-size:12px;line-height:1.45}
+}
 </style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-
 <header class="hd" id="top"><div class="wrap top">
-  <a class="brand" href="#top" aria-label="Khorrino Solutions, top of page"><svg class="mark" viewBox="0 0 210 100" aria-hidden="true"><g fill="currentColor"><polygon points="0,0 26,0 26,48 0,74"/><polygon points="78,0 114,0 14,100 0,100 0,78"/><polygon points="59,59 100,100 68,100 43,75"/></g><polygon fill="var(--gold)" points="122,0 210,0 188,22 131,22 114,39 194,39 204,49 204,90 194,100 108,100 86,78 182,78 182,61 69,61 65,57"/></svg><span class="wm">Khorrino</span><span class="mono">Solutions</span></a>
-  <a class="lk" href="#contact">Contact</a>
+  <a class="brand" href="/" aria-label="Khorrino Solutions, home"><svg class="mark" viewBox="0 0 210 100" aria-hidden="true"><g fill="currentColor"><polygon points="0,0 26,0 26,48 0,74"/><polygon points="78,0 114,0 14,100 0,100 0,78"/><polygon points="59,59 100,100 68,100 43,75"/></g><polygon fill="var(--gold)" points="122,0 210,0 188,22 131,22 114,39 194,39 204,49 204,90 194,100 108,100 86,78 182,78 182,61 69,61 65,57"/></svg><span class="wm">Khorrino</span><span class="mono">Solutions</span></a>
+  <span class="sp"></span>
+  <a class="lk" href="mailto:5miguelamare@gmail.com">Contact</a>
   <button class="tt" id="theme" type="button"><span class="sr-only">Switch to </span><span id="tt-l">Dark</span><span class="sr-only"> theme</span></button>
-  <button class="mb" id="menu-b" type="button" aria-haspopup="dialog" aria-controls="menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 22.5 12 12 22.5 1.5 12Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 10.5h8M8 13.5h8" stroke="var(--gold)" stroke-width="1.6"/></svg><span>Menu</span></button>
-</div><span class="prog" aria-hidden="true"></span></header>
-
-<dialog class="menu" id="menu" aria-label="Menu">
-  <div class="wrap menu-in">
-    <div class="menu-top"><a class="brand" href="#top" data-go aria-label="Khorrino Solutions, top of page"><svg class="mark" viewBox="0 0 210 100" aria-hidden="true"><g fill="currentColor"><polygon points="0,0 26,0 26,48 0,74"/><polygon points="78,0 114,0 14,100 0,100 0,78"/><polygon points="59,59 100,100 68,100 43,75"/></g><polygon fill="var(--gold)" points="122,0 210,0 188,22 131,22 114,39 194,39 204,49 204,90 194,100 108,100 86,78 182,78 182,61 69,61 65,57"/></svg><span class="wm">Khorrino</span><span class="mono">Solutions</span></a><button class="mb" id="menu-x" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 22.5 12 12 22.5 1.5 12Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M9 9l6 6M15 9l-6 6" stroke="var(--gold)" stroke-width="1.6"/></svg><span>Close</span></button></div>
-    <nav aria-label="Sections"><ol><li style="--i:0"><a href="#idea"><span class="n">01</span><span class="t">Idea</span></a></li><li style="--i:1"><a href="#work"><span class="n">02</span><span class="t">Offer</span></a></li><li style="--i:2"><a href="#cases"><span class="n">03</span><span class="t">Cases</span></a></li><li style="--i:3"><a href="#fit"><span class="n">04</span><span class="t">Fit</span></a></li><li style="--i:4"><a href="#about"><span class="n">05</span><span class="t">About</span></a></li><li style="--i:5"><a href="#contact"><span class="n">06</span><span class="t">Contact</span></a></li></ol></nav>
-    <div class="menu-foot" style="--i:6"><a href="mailto:5miguelamare@gmail.com?subject=One%20case">5miguelamare@gmail.com</a><a href="https://www.linkedin.com/in/milpz" rel="noopener">LinkedIn</a><span>Madrid · CET</span></div>
-  </div>
-</dialog>
-
+</div></header>
 <main id="main">
-
-<section class="hero-sc" aria-labelledby="h1">
-  <div class="wrap hero">
-    <div class="full">
-          <h1 id="h1" class="hl"><span class="b1 ld" style="--i:0">The bot answers what's known.</span> <span class="b2 ld" style="--i:2">A person <em class="s">owns</em> the rest.</span></h1>
-          <p class="who ld" style="--i:4">I’m Miguel López. I help ecommerce teams improve order tracking, returns, and exchanges, and make sure cases don’t get lost between the bot and the team.</p>
-          <a class="btn ld" style="--i:5" href="#contact">Tell me what's stuck
-            <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5"/></svg></a>
-          <a class="see ld" style="--i:5" href="#cases">See a case<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M7 1v12M2 8l5 5 5-5"/></svg></a>
-          <p class="desk ld" style="--i:6">I work inside the helpdesk you already use: Gorgias, Zendesk and others.</p>
-        </div>
-    <span class="drop" aria-hidden="true"></span>
-  </div>
-</section>
-<section class="sec rules-sc" id="idea" aria-labelledby="idea-h">
-  <div>
-    <div class="wrap">
-      <div class="rgrid">
-        <div class="sec-h">
-          <p class="label">How it works</p>
-          <h2 id="idea-h">One case. One owner.</h2>
-          <p class="intro">This is a service, not software or a chatbot. I shape how your bot and your team pass each case between them, using the helpdesk and tools you already have. The customer never has to start over.</p>
-        </div>
-        <ol class="rules rules4">
-          <li class="rv" style="--d:0"><span class="mono n">1 / 4</span><h3>Answers</h3><p>From your catalog, policies and order data. If it isn't there, the bot doesn't make it up.</p></li>
-          <li class="rv" style="--d:1"><span class="mono n">2 / 4</span><h3>Asks once</h3><p>When one detail is missing, it asks for that detail and nothing more.</p></li>
-          <li class="rv" style="--d:2"><span class="mono n">3 / 4</span><h3>Passes it on</h3><p>A person receives the case with the conversation, the files and everything the bot already checked.</p></li>
-          <li class="rv" style="--d:3"><span class="mono n">4 / 4</span><h3>Sees it through</h3><p>That person stays on the case until the solution is confirmed.</p></li>
-        </ol>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="work" aria-labelledby="work-h">
-  <div class="wrap">
-    <div class="gal-h">
-      <div class="sec-h">
-        <p class="label">What I offer</p>
-        <h2 id="work-h" class="rv">Before the order, after it, and how we <em class="s">work</em>.</h2>
-        <p class="intro rv">You tell me what's stuck, in a few lines. Then we go through one real example together, anonymized, from the first message to the last. After that we choose one of three ways to work.</p>
-      </div>
-      <div class="gctl" data-for="offer-track"><button type="button" class="pv" aria-label="Previous"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M13 7H1M6 2L1 7l5 5"/></svg></button><span class="gof mono" aria-hidden="true">1 / 5</span><button type="button" class="nx" aria-label="Next"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5"/></svg></button></div>
-    </div>
-    <ul class="gtrack" id="offer-track" aria-label="What I offer" tabindex="0">
-      <li class="slide">
-        <p class="label">Pre-purchase</p>
-        <h3>Helps people choose. Doesn't invent.</h3>
-        <p class="sp">I prepare the bot with your catalog, product pages, size guides and policies.</p>
-        <div class="chat" role="group" aria-label="Example chat, fictional">
-          <div class="chat-bar"><span class="chat-dot" aria-hidden="true"></span>Store chat<span class="chat-tag">Fictional</span></div>
-          <ol class="chat-log">
-            <li class="msg in"><p>I'm usually an M. Will this tee fit?</p><span class="meta">Customer · 14:21</span></li>
-            <li class="msg out"><p>This tee has a slim fit. The size guide lists M for chests up to 96 cm. What’s your chest measurement?</p><span class="meta">Bot · 14:21</span></li>
-          </ol>
-        </div>
-        <p class="foot-n">If the answer isn't in your store information, the bot says so and passes the question on.</p>
-        <button type="button" class="more" aria-haspopup="dialog"><span>See more</span><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1 13 7 7 13 1 7Z" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M7 4.5v5M4.5 7h5" stroke="var(--gold)" stroke-width="1.2"/></svg></button>
-        <template class="more-t"><p class="label">Pre-purchase</p><h3>Helps people choose. Doesn't invent.</h3><div class="dblk"><p class="label">What I set up</p><ul class="dl"><li>The bot answers from your catalog, product pages, size guides and shipping and return policies.</li><li>Clear points where a question goes to a person, with the chat attached.</li><li>Answers written in your store's tone.</li></ul></div><div class="dblk"><p class="label">What the bot won't do</p><ul class="dl"><li>Invent stock, discounts or delivery dates.</li><li>Promise anything your policies don't say.</li></ul></div><div class="dblk"><p class="label">Usually in</p><p class="dtools">Gorgias or Zendesk for the chat · Shopify for the catalog</p></div></template>
-      </li>
-      <li class="slide">
-        <p class="label">Post-purchase</p>
-        <h3>Coordinates the next step.</h3>
-        <p class="sp">Shipments, incidents, exchanges, returns and complaints. I can tune how your team handles them, or take on the follow-up myself.</p>
-        <div class="chat" role="group" aria-label="Example chat, fictional">
-          <div class="chat-bar"><span class="chat-dot" aria-hidden="true"></span>Store chat<span class="chat-tag">Fictional</span></div>
-          <ol class="chat-log">
-            <li class="msg in"><p>My tracking hasn't moved in four days.</p><span class="meta">Customer · 09:12</span></li>
-            <li class="msg out"><p>The carrier shows it held at the depot since Monday. I've passed it to Ana with your order and tracking. She'll come back to you.</p><span class="meta">Bot · 09:12</span></li>
-            <li class="sys"><span>Assigned to Ana · order and tracking attached</span></li>
-          </ol>
-        </div>
-        <p class="foot-n">I don't replace your warehouse or your accounting. The case reaches whoever owns the next step.</p>
-        <button type="button" class="more" aria-haspopup="dialog"><span>See more</span><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1 13 7 7 13 1 7Z" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M7 4.5v5M4.5 7h5" stroke="var(--gold)" stroke-width="1.2"/></svg></button>
-        <template class="more-t"><p class="label">Post-purchase</p><h3>Coordinates the next step.</h3><div class="dblk"><p class="label">Cases it covers</p><ul class="dl"><li>Where is my order</li><li>Damaged or wrong item</li><li>Exchanges and returns</li><li>Refund requests</li><li>Complaints</li></ul></div><div class="dblk"><p class="label">How a case moves</p><ol class="dsteps"><li><span class="n">01</span>The bot collects the order, photos and tracking.</li><li><span class="n">02</span>One person receives it, with everything in one place.</li><li><span class="n">03</span>The customer hears what happens next.</li><li><span class="n">04</span>The case closes when the solution is confirmed.</li></ol></div><div class="dblk"><p class="label">Usually in</p><p class="dtools">Shopify for orders · Reveni for returns · Slack to reach your team</p></div></template>
-      </li>
-      <li class="slide">
-        <p class="label">Way to work</p>
-        <h3>Setup</h3>
-        <p class="sp">I build the bot rules, the handoff and the case routines inside your helpdesk and document them. Your team runs them.</p>
-        <p class="get"><span class="label">You get</span>A working setup and written documentation that your team keeps.</p>
-        <button type="button" class="more" aria-haspopup="dialog"><span>See more</span><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1 13 7 7 13 1 7Z" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M7 4.5v5M4.5 7h5" stroke="var(--gold)" stroke-width="1.2"/></svg></button>
-        <template class="more-t"><p class="label">Way to work</p><h3>Setup</h3><div class="dblk"><p class="label">How it goes</p><ol class="dsteps"><li><span class="n">01</span>You tell me what's stuck, in a few lines.</li><li><span class="n">02</span>We go through one real case together, anonymized.</li><li><span class="n">03</span>I build the bot rules, the handoff and the case routines in your helpdesk.</li><li><span class="n">04</span>I write it all down and hand it to your team.</li></ol></div></template>
-      </li>
-      <li class="slide">
-        <p class="label">Way to work</p>
-        <h3>Ongoing</h3>
-        <p class="sp">I run one area day-to-day, such as returns or incidents, inside your tools.</p>
-        <p class="get"><span class="label">You get</span>One person who owns those cases until each solution is confirmed.</p>
-        <button type="button" class="more" aria-haspopup="dialog"><span>See more</span><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1 13 7 7 13 1 7Z" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M7 4.5v5M4.5 7h5" stroke="var(--gold)" stroke-width="1.2"/></svg></button>
-        <template class="more-t"><p class="label">Way to work</p><h3>Ongoing</h3><div class="dblk"><p class="label">How it goes</p><ol class="dsteps"><li><span class="n">01</span>We pick one area, such as returns or incidents.</li><li><span class="n">02</span>I work it inside your tools, under your rules.</li><li><span class="n">03</span>I own each case until the solution is confirmed.</li><li><span class="n">04</span>I tell you what keeps repeating, so it can be fixed at the source.</li></ol></div></template>
-      </li>
-      <li class="slide">
-        <p class="label">Way to work</p>
-        <h3>Mixed</h3>
-        <p class="sp">Part setup, part ongoing, shaped around your team and what's stuck.</p>
-        <p class="get"><span class="label">You get</span>The mix we agree on, written down.</p>
-        <button type="button" class="more" aria-haspopup="dialog"><span>See more</span><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1 13 7 7 13 1 7Z" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M7 4.5v5M4.5 7h5" stroke="var(--gold)" stroke-width="1.2"/></svg></button>
-        <template class="more-t"><p class="label">Way to work</p><h3>Mixed</h3><div class="dblk"><p class="label">How it goes</p><ol class="dsteps"><li><span class="n">01</span>We look at what's stuck and what your team already does well.</li><li><span class="n">02</span>I set up the parts your team will run.</li><li><span class="n">03</span>I take on the part you'd rather hand over.</li><li><span class="n">04</span>We write down who owns what.</li></ol></div></template>
-      </li>
-    </ul>
-    <p class="terms rv">What I handle, what I can access and how money decisions are made: each brand and I agree on all three.</p>
-  </div>
-</section>
-
-<section class="sec" id="cases" aria-labelledby="cases-h">
-  <div class="wrap">
-    <div class="sec-h">
-      <p class="label">Three cases</p>
-      <h2 id="cases-h" class="rv">Same bot. A different <em class="s">outcome</em>.</h2>
-      <p class="intro rv">See what changes when the bot hands over what it knows and someone takes responsibility for the next step. Switch between ‘Without me’ and ‘With me’.</p>
-    </div>
-
-    <div class="dctl">
-      <div class="ctabs" id="ctabs" role="group" aria-label="Example cases"></div>
-      <div class="seg" role="group" aria-label="Version of the case">
-        <button type="button" data-v="without" aria-pressed="true" aria-controls="case-panel">Without me</button>
-        <button type="button" data-v="with" aria-pressed="false" aria-controls="case-panel">With me</button>
-      </div>
-    </div>
-    <p class="sr-only" id="live" aria-live="polite"></p>
-
-    <div id="case-panel">
-    </div>
-    <ol class="csum" aria-label="The three cases in short">
-      <li>
-        <p class="mono csum-n">01 · Fictional example</p>
-        <h3>The parcel that stopped moving</h3>
-        <p class="csum-q">“My order was due on Tuesday. The tracking hasn’t changed all week. Can someone check where it is?”</p>
-        <dl>
-          <dt class="label">Problem</dt><dd>The bot correctly says it can’t confirm a delivery date and shares the tracking link. The ticket closes. Two days later, the customer writes again. Nobody has contacted the carrier.</dd>
-          <dt class="label">What I change</dt><dd>I set up a rule that keeps overdue shipments open and gives the team a clear deadline for the next update.</dd>
-          <dt class="label">Outcome</dt><dd>The customer gets the promised update. The case stays open until delivery or an agreed resolution is confirmed.</dd>
-        </dl>
-      </li>
-      <li>
-        <p class="mono csum-n">02 · Fictional example</p>
-        <h3>The photos you already sent</h3>
-        <p class="csum-q">“My shirt arrived with a tear. I sent photos on Monday. Do I need to do anything else?”</p>
-        <dl>
-          <dt class="label">Problem</dt><dd>The bot looks at the new message without the original claim. It asks for photos again. The customer has to explain the problem twice before anyone reviews it.</dd>
-          <dt class="label">What I change</dt><dd>I set up follow-ups so they reach the person handling the original claim, with the evidence already attached. If the bot can’t find the claim, it sends the message for review instead of restarting it.</dd>
-          <dt class="label">Outcome</dt><dd>The store approves the refund. The customer is notified once it’s been issued.</dd>
-        </dl>
-      </li>
-      <li>
-        <p class="mono csum-n">03 · Fictional example</p>
-        <h3>The refund that isn’t about speed</h3>
-        <p class="csum-q">“I chose store credit for my return. Can you refund my card instead? I can reorder now. I just don’t want to be stuck with credit.”</p>
-        <dl>
-          <dt class="label">Problem</dt><dd>The bot explains when store credit is issued. When the customer asks again, the team repeats the timeline. Nobody checks whether the refund method can still be changed.</dd>
-          <dt class="label">What I change</dt><dd>I define which requests the bot should hand off, what the team needs to verify and who can approve a change involving money.</dd>
-          <dt class="label">Outcome</dt><dd>The customer knows the refund will go to their card and the processing time hasn’t changed.</dd>
-        </dl>
-      </li>
-    </ol>
-    <p class="fict mono">These are fictional examples.</p>
-  </div>
-</section>
-
-<section class="sec" id="fit" aria-labelledby="fit-h">
-  <div class="wrap">
-    <div class="sec-h">
-      <p class="label">Fit</p>
-      <h2 id="fit-h" class="rv">Is this a fit?</h2>
-    </div>
-    <p class="fit-p rv">I work with online stores that want better support without replacing their helpdesk. I coordinate with your warehouse and finance teams; they keep ownership of their work.</p>
-    <div class="stand rv">
-      <p class="label">What I stand behind</p>
-      <p>The bot answers only from verified store information and hands off when it doesn't know. The setup is documented and stays with your team. You keep your tools and your data.</p>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="about" aria-labelledby="about-h">
-  <div class="wrap">
-    <div class="sec-h">
-      <p class="label">About</p>
-      <h2 id="about-h" class="rv">Support for online stores, from someone who has sold online since 2018.</h2>
-    </div>
-    <div class="about-grid">
-      <div>
-        <p class="about-p rv">I set up and run customer support for online stores, including the automations and AI agents behind it, and I own the cases a bot can’t close: wrong shipments, manufacturer errors, claims and returns. I’ve handled them from both sides: as a seller with my own stores, and for almost three years at Fourthwall, a US platform that powers over 200,000 creator stores, where I was promoted to Product Listing Manager and coordinated a team of three.</p>
-        <p class="about-note rv">I look for the cause, not just the ticket. When every pin shipped white, whatever color the customer had picked, I traced it to a misconfigured product option and fixed it at the source. I adjusted creators’ designs to what the printers and Printful’s embroidery could actually produce, and when creators kept asking which colors to use, wrote a reply the team could reuse.</p>
-        <p class="about-note rv">On refunds, I recommend yes when the customer is right or when it protects the brand, and no when the expectation wasn’t realistic; your team signs off on the money. I work inside your helpdesk, not instead of it, and every case I take stays with me until it’s closed.</p>
-
-        <p class="about-note rv">I work from Madrid (CET), in English and Spanish.</p>
-        <div class="owned rv"><p class="label">What I own</p><ul class="owned-l"><li>Wrong shipments</li><li>Claims and returns</li><li>Manufacturer errors, until they’re fixed</li><li>Listing and variant fixes</li><li>Print and embroidery file fixes</li><li>Support automations and AI agents</li></ul></div>
-        <div class="reviews rv"><p class="label">Client reviews on Upwork</p><ul class="reviews-l"><li><figure><blockquote>“Miguel was part of our team for over 2 years. He was trusted and went above and beyond for the team. Did great work.”</blockquote><figcaption>Product Listings Manager contract · 2022–2024</figcaption></figure></li><li><figure><blockquote>“Professional, reliable and transparent.”</blockquote><figcaption>Store audit · 2025</figcaption></figure></li></ul></div>
-      </div>
-      <div class="rv">
-        <p class="label career-h">Background</p>
-        <ol class="trace career" aria-label="Career timeline">
-          <li class="ev own"><span class="t">2026–now</span><span class="node" aria-hidden="true"></span><div class="bd"><span class="w">Independent · Madrid</span><p>Khorrino Solutions: support operations for online stores</p><p class="ev-note">Support setups in Gorgias and Zendesk, AI agents, and automations with n8n, Make, Zapier and my own code, written with AI.</p></div></li>
-          <li class="ev"><span class="t">2026</span><span class="node" aria-hidden="true"></span><div class="bd"><span class="w">Fever · Madrid</span><p>Sales Operations (bookings and ticketing)</p><p class="ev-note">Investigated booking and ticket discrepancies.</p></div></li>
-          <li class="ev"><span class="t">2022–24</span><span class="node" aria-hidden="true"></span><div class="bd"><span class="w">Fourthwall (US) · Remote</span><p>Product Listing team, promoted to Product Listing Manager</p><p class="ev-note">Coordinated a team of three. Handled creator and customer cases end to end and worked with manufacturers and Printful until errors were resolved. Over 5,900 hours logged.</p></div></li>
-          <li class="ev"><span class="t">2018–now</span><span class="node" aria-hidden="true"></span><div class="bd"><span class="w">My own stores</span><p>Shopify, Etsy and print-on-demand marketplaces</p><p class="ev-note">Ran the catalog, customer service, returns and wrong shipments; about 7,700 sales on two print-on-demand marketplaces.</p></div></li>
-        </ol>
-      </div>
-    </div>
-    <p class="tools-line rv">Tools I work with include Zendesk, Gorgias, Shopify, Reveni, HubSpot and Slack.</p>
-  </div>
-</section>
-
-<section class="close" id="contact" aria-labelledby="contact-h">
-  <div class="wrap">
-    <p class="label">Contact</p>
-    <h2 id="contact-h" class="rv">Send me one <em class="s">case</em>.</h2>
-    <p class="lead rv">Send a few lines and one example. Anonymized is fine.</p>
-    <a class="mail rv" href="mailto:5miguelamare@gmail.com?subject=One%20case">5miguelamare@gmail.com</a>
-    <dl class="cinfo rv">
-      <div><dt class="label">LinkedIn</dt><dd><a href="https://www.linkedin.com/in/milpz" rel="noopener">linkedin.com/in/milpz</a></dd></div>
-      <div><dt class="label">Based in</dt><dd>Madrid, Spain · CET</dd></div>
-    </dl>
-  </div>
-</section>
+<h1 class="sr-only">Khorrino Solutions: Customer Service and Cybersecurity. Two services, each hired on its own.</h1>
+<nav class="intro" aria-label="Choose a service">
+  <a class="half h-cs" href="ecommerce.html"><span class="n">01</span><h2><span>Customer</span><span>Service</span></h2><span class="k">E-commerce support &amp; operations</span><p>For online stores. I improve order tracking, returns and exchanges, and make sure cases don’t get lost between the bot and the team, inside the helpdesk you already use.</p><span class="go"><span class="t">Enter<span class="lg"> Customer Service</span></span><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5"/></svg></span></a>
+  <a class="half h-cy" href="security.html"><span class="n">02</span><h2><span>Cyber</span><span>security</span></h2><span class="k">For small businesses in any sector</span><p>Account and access reviews and basic penetration testing within an agreed scope. You get a report with what we could verify, priorities and next steps.</p><span class="go"><span class="t">Enter<span class="lg"> Cybersecurity</span></span><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5"/></svg></span><span class="aside">You don’t need an online store to hire it.</span></a>
+</nav>
 </main>
-<dialog class="drawer" id="drawer" aria-labelledby="drawer-h">
-  <div class="d-in">
-    <div class="d-top"><button class="mb" id="drawer-x" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 22.5 12 12 22.5 1.5 12Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M9 9l6 6M15 9l-6 6" stroke="var(--gold)" stroke-width="1.6"/></svg><span>Close</span></button></div>
-    <div id="drawer-b"></div>
-  </div>
-</dialog>
-
-<footer>
-  <div class="wrap">
-    <p class="mono">&copy; 2026 Miguel López · Khorrino Solutions</p>
-    <nav aria-label="Footer">
-      <a href="#cases">Cases</a><a href="#top">Top</a>
-    </nav>
-  </div>
-</footer>
-
 <script>
 (function(){
-  var root=document.documentElement;
-  root.classList.add('js');
-
-  /* theme (saved choice is applied in <head>) */
-  var tb=document.getElementById('theme'),tl=document.getElementById('tt-l');
+  var root=document.documentElement,tb=document.getElementById('theme'),tl=document.getElementById('tt-l');
   var mq=window.matchMedia?matchMedia('(prefers-color-scheme: dark)'):null;
   function isDark(){var t=root.getAttribute('data-theme');if(t)return t==='dark';return !!(mq&&mq.matches)}
-  function syncTb(){tl.textContent=isDark()?'Light':'Dark'}
-  syncTb();
-  tb.addEventListener('click',function(){var n=isDark()?'light':'dark';root.setAttribute('data-theme',n);try{localStorage.setItem('ks-theme',n)}catch(e){}syncTb()});
-  if(mq){if(mq.addEventListener)mq.addEventListener('change',syncTb);else if(mq.addListener)mq.addListener(syncTb)}
-
-  /* demo data: [time, who, kind, text, cue]; cue (flag rows only) is the written reason; kind: cust | bot | team | flag | hand | own
-     cust = customer, bot = the store's bot, team = a person without case ownership,
-     flag = a step where the case is dropped or repeated, hand = handoff, own = the case owner */
-  var CASES=[
-    {title:'The parcel that stopped moving',
-     change:'I set up a rule that keeps overdue shipments open and gives the team a clear deadline for the next update.',
-     without:{trace:[
-        ['Day 1 · 09:12','Customer','cust','“My order was due on Tuesday. The tracking hasn’t changed all week. Can someone check where it is?”'],
-        ['Day 1 · 09:12','Bot','bot','The bot correctly says it can’t confirm a delivery date and shares the tracking link.'],
-        ['Day 1 · 09:13','Helpdesk','flag','The ticket closes.','closed'],
-        ['Day 3 · 10:20','Customer','cust','Two days later, the customer writes again.']],
-      outcome:'Nobody has contacted the carrier.',
-      card:{id:'#5127',status:'Closed',at:'Day 1 · 09:13',subject:'Tracking not updated',assignee:null,channel:'Chat',
-        tags:[['Closed after reply',1]],note:null}},
-     with:{trace:[
-        ['Day 1 · 09:12','Customer','cust','“My order was due on Tuesday. The tracking hasn’t changed all week. Can someone check where it is?”'],
-        ['Day 1 · 09:12','Bot','bot','The bot records the last confirmed scan and sends the case to the person responsible for delivery issues.'],
-        ['Day 1 · 09:40','Ana','own','They open an inquiry with the carrier and tell the customer: “I’ll update you tomorrow by 3 p.m., even if we’re still waiting to hear back.”']],
-      outcome:'The customer gets the promised update. The case stays open until delivery or an agreed resolution is confirmed.',
-      card:{id:'#5127',status:'Open',snap:'Ticket snapshot · after escalation',subject:'Tracking not updated',assignee:'Ana',channel:'Chat',
-        tags:[['Owner assigned',0],['Carrier inquiry logged',0],['Next update scheduled',0]],note:false}}},
-
-    {title:'The photos you already sent',
-     change:'I set up follow-ups so they reach the person handling the original claim, with the evidence already attached. If the bot can’t find the claim, it sends the message for review instead of restarting it.',
-     without:{trace:[
-        ['Day 3 · 18:40','Customer','cust','“My shirt arrived with a tear. I sent photos on Monday. Do I need to do anything else?”'],
-        ['Day 3 · 18:40','Bot','flag','The bot looks at the new message without the original claim. It asks for photos again.','repeated']],
-      outcome:'The customer has to explain the problem twice before anyone reviews it.',
-      card:{id:'#4812',status:'New',at:'Day 3 · 18:40',subject:'Torn shirt, follow-up',assignee:null,channel:'Chat',
-        tags:[['New ticket',1],['Photos requested again',1]],note:null}},
-     with:{trace:[
-        ['Day 3 · 18:40','Customer','cust','“My shirt arrived with a tear. I sent photos on Monday. Do I need to do anything else?”'],
-        ['Day 3 · 18:40','Bot','bot','The bot recognizes a follow-up and adds it to the existing claim.'],
-        ['Day 3 · 18:41','Handoff','hand','The person reviewing it gets the order, the photos and the refund request together.'],
-        ['Day 4 · 10:05','Marco','own','They confirm that the photos are on file and check what the store can offer.']],
-      outcome:'The store approves the refund. The customer is notified once it’s been issued.',
-      card:{id:'#4812',status:'Open',snap:'Ticket snapshot · before review',subject:'Torn shirt, follow-up',assignee:'Marco',channel:'Chat',
-        tags:[['Original claim',0],['Photos on file',0],['Owner assigned',0],['Refund requested',0]],note:false}}},
-
-    {title:'The refund that isn’t about speed',
-     change:'I define which requests the bot should hand off, what the team needs to verify and who can approve a change involving money.',
-     without:{trace:[
-        ['Day 1 · 11:30','Customer','cust','“I chose store credit for my return. Can you refund my card instead? I can reorder now. I just don’t want to be stuck with credit.”'],
-        ['Day 1 · 11:30','Bot','bot','The bot explains when store credit is issued.'],
-        ['Day 2 · 09:15','Team','flag','When the customer asks again, the team repeats the timeline.','repeated']],
-      outcome:'Nobody checks whether the refund method can still be changed.',
-      card:{id:'#3390',status:'Open',at:'Day 2 · 09:15',subject:'Refund method change',assignee:null,channel:'Email',
-        tags:[['Return timing explained',1]],note:null}},
-     with:{trace:[
-        ['Day 1 · 11:30','Customer','cust','“I chose store credit for my return. Can you refund my card instead? I can reorder now. I just don’t want to be stuck with credit.”'],
-        ['Day 1 · 11:30','Bot','bot','The bot passes on the actual request: change the refund method, not the processing time.'],
-        ['Day 1 · 14:00','Ana','own','The person handling the return checks whether the credit has been issued and asks whoever can authorize the change.'],
-        ['Day 2 · 10:00','Store','team','In this example, the store approves it.']],
-      outcome:'The customer knows the refund will go to their card and the processing time hasn’t changed.',
-      card:{id:'#3390',status:'Open',snap:'Ticket snapshot · after approval',subject:'Refund method change',assignee:'Ana',channel:'Email',
-        tags:[['Credit status checked',0],['Store approval recorded',0],['Card refund pending',0]],note:false}}}
-  ];
-
-  var panel=document.getElementById('case-panel'),live=document.getElementById('live'),
-      ctabs=document.getElementById('ctabs'),
-      seg=document.querySelectorAll('.seg button');
-  var idx=0,view='without';
-
-  function trace(list){
-    var out='',day='',k=0;
-    list.forEach(function(e){
-      var p=e[0].split(' · '),who=e[1];
-      if(p[0]!==day){day=p[0];out+='<li class="dy mono" style="--k:'+(k++)+'">'+day+'</li>'}
-      if(e[2]==='own')who+=', owner';
-      else if(e[2]==='flag'&&e[4])who+=' · '+e[4];
-      out+='<li class="ev '+e[2]+'" style="--k:'+(k++)+'"><span class="t">'+p[1]+'</span><span class="node" aria-hidden="true"></span><div class="bd"><span class="w">'+who+'</span><p>'+e[3]+'</p></div></li>';
-    });
-    return '<ol class="trace" aria-label="Case timeline" style="--n:'+k+'">'+out+'</ol>';
-  }
-  function card(c){
-    var a=c.assignee?'<dd><span class="dot on" aria-hidden="true"></span>'+c.assignee+'</dd>':'<dd class="none"><span class="dot" aria-hidden="true"></span>Unassigned</dd>';
-    return '<aside class="tk" aria-label="Ticket in your own helpdesk">'+
-      '<div class="tk-bar mono"><span>Your helpdesk</span><span>'+(c.snap||'As of '+c.at)+'</span></div>'+
-      '<div class="tk-in"><p class="tk-id mono"><span>'+c.id+'</span><span class="st">'+c.status+'</span></p>'+
-      '<h4>'+c.subject+'</h4>'+
-      '<dl><dt>Assignee</dt>'+a+'<dt>Channel</dt><dd>'+c.channel+'</dd>'+(c.next?'<dt>Next update</dt><dd>'+c.next+'</dd>':'')+'</dl>'+
-      '<ul class="tags" aria-label="Context tags">'+c.tags.map(function(t,i){return '<li style="--t:'+i+'"'+(t[1]?' class="miss"':'')+'>'+t[0]+'</li>'}).join('')+'</ul>'+
-      (c.note===false?'':c.note?'<div class="note"><span class="label">Internal note from the bot</span>'+c.note+'</div>':'<div class="note empty"><span class="label">Internal note</span>Empty.</div>')+
-      '</div></aside>';
-  }
-  function render(announce){
-    var c=CASES[idx],v=c[view];
-    panel.innerHTML='<p class="sr-only">'+c.title+'</p>'+
-      '<div class="stage">'+trace(v.trace)+card(v.card)+(view==='with'?'<div class="outc y"><span class="label">Outcome</span><p>'+v.outcome+'</p><span class="label chg">What I change</span><p>'+c.change+'</p></div>':'<div class="outc n"><span class="label">Outcome</span><p>'+v.outcome+'</p></div>')+'</div>';
-    [].forEach.call(ctabs.children,function(b,i){b.setAttribute('aria-pressed',i===idx?'true':'false')});
-    var at=ctabs.children[idx];if(at&&ctabs.scrollWidth>ctabs.clientWidth){var l=at.offsetLeft-ctabs.offsetLeft;if(l<ctabs.scrollLeft||l+at.offsetWidth>ctabs.scrollLeft+ctabs.clientWidth)ctabs.scrollLeft=l-16}
-    seg.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-v')===view?'true':'false')});
-    if(announce){
-      live.textContent='Case '+(idx+1)+' of '+CASES.length+': '+c.title+', '+(view==='with'?'with me':'without me');
-      play();
-    }
-  }
-  /* the trace plays like messages arriving; played once on first view, then on every switch */
-  var seen=false;
-  function play(){var st=panel.querySelector('.stage');if(st)st.classList.add('play')}
-  function go(d){idx=(idx+d+CASES.length)%CASES.length;render(true)}
-  CASES.forEach(function(c,i){
-    var b=document.createElement('button');b.type='button';b.setAttribute('aria-controls','case-panel');
-    b.innerHTML='<span class="n mono">0'+(i+1)+'</span><span>'+c.title+'</span>';
-    b.addEventListener('click',function(){if(idx!==i){idx=i;render(true)}});
-    b.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();go(e.key==='ArrowRight'?1:-1);ctabs.children[idx].focus()}});
-    ctabs.appendChild(b);
-  });
-  seg.forEach(function(b){b.addEventListener('click',function(){var v=b.getAttribute('data-v');if(v!==view){view=v;render(true)}})});
-  /* reserve the height of the tallest case and view so the page below never jumps */
-  function measure(){
-    var i0=idx,v0=view,h=0;
-    panel.style.minHeight='';
-    for(var i=0;i<CASES.length;i++)for(var k=0;k<2;k++){idx=i;view=k?'with':'without';render(false);h=Math.max(h,panel.offsetHeight)}
-    idx=i0;view=v0;render(false);
-    panel.style.minHeight=h+'px';
-  }
-  render(false);
-  measure();
-  if('IntersectionObserver' in window){
-    var po=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting&&!seen){seen=true;play();po.disconnect()}})},{threshold:0.25});
-    po.observe(panel);
-  }
-  function pcheck(){if(seen)return;var r=panel.getBoundingClientRect();if(r.top<innerHeight*0.75&&r.bottom>0){seen=true;play()}}
-  addEventListener('scroll',pcheck,{passive:true});setTimeout(pcheck,400);
-  var lw=innerWidth,mt;
-  addEventListener('resize',function(){if(innerWidth===lw)return;lw=innerWidth;clearTimeout(mt);mt=setTimeout(measure,150)});
-  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(measure);
-
-  /* header hairline once scrolled */
-  var hd=document.querySelector('.hd');
-  function sc(){hd.classList.toggle('sc',scrollY>8)}
-  addEventListener('scroll',sc,{passive:true});sc();
-
-  /* in-page links (header Contact, hero buttons): focus lands on the target's heading */
-  document.addEventListener('click',function(e){
-    var a=e.target.closest&&e.target.closest('a[href^="#"]');
-    if(!a||a.closest('#menu')||a.classList.contains('skip'))return;
-    var h=a.getAttribute('href');if(h.length<2||h==='#top')return;
-    var t=document.getElementById(h.slice(1));if(!t)return;
-    var hh=t.querySelector('h1,h2')||t;
-    if(!hh.hasAttribute('tabindex'))hh.setAttribute('tabindex','-1');
-    setTimeout(function(){hh.focus({preventScroll:true})},0);
-  });
-
-  /* menu */
-  var mb=document.getElementById('menu-b'),md=document.getElementById('menu'),mx=document.getElementById('menu-x');
-  if(md&&md.showModal){
-    var still=function(){return window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches};
-    var secs=[].slice.call(md.querySelectorAll('ol a')).map(function(a){return [a,document.querySelector(a.getAttribute('href'))]});
-    function openM(){
-      var b=mb.getBoundingClientRect();md.style.setProperty('--ox',(b.left+b.width-11)+'px');md.style.setProperty('--oy',(b.top+b.height/2)+'px');
-      var here=null;secs.forEach(function(x){if(x[1]&&x[1].getBoundingClientRect().top<innerHeight*0.4)here=x[0]});
-      secs.forEach(function(x){if(x[0]===here)x[0].setAttribute('aria-current','location');else x[0].removeAttribute('aria-current')});
-      md.classList.remove('closing');md.showModal();mb.setAttribute('aria-expanded','true');
-    }
-    function shutM(then){
-      if(!md.open)return;
-      var done=function(){md.classList.remove('closing');md.close();mb.setAttribute('aria-expanded','false');if(then)then();else mb.focus({preventScroll:true})};
-      if(still()){done();return}
-      md.classList.add('closing');setTimeout(done,480);
-    }
-    mb.addEventListener('click',openM);
-    mx.addEventListener('click',function(){shutM()});
-    md.addEventListener('cancel',function(e){e.preventDefault();shutM()});
-    md.addEventListener('click',function(e){
-      var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;
-      e.preventDefault();var h=a.getAttribute('href'),t=document.querySelector(h);
-      if(t){var y=t.getBoundingClientRect().top+scrollY-72;window.scrollTo({top:y,behavior:'instant'});history.replaceState(null,'',h)}shutM(t?function(){var hh=t.querySelector('h1,h2')||t;if(!hh.hasAttribute('tabindex'))hh.setAttribute('tabindex','-1');hh.focus({preventScroll:true})}:null);
-    });
-  }
-
-  /* offer detail drawer */
-  var dr=document.getElementById('drawer'),db=document.getElementById('drawer-b'),dx=document.getElementById('drawer-x'),dOpener=null;
-  if(dr&&dr.showModal){
-    var dStill=function(){return window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches};
-    [].forEach.call(document.querySelectorAll('.slide .more'),function(b){
-      b.addEventListener('click',function(){
-        var t=b.parentNode.querySelector('.more-t');db.innerHTML='';db.appendChild(t.content.cloneNode(true));
-        var h=db.querySelector('h3');h.id='drawer-h';dOpener=b;dr.classList.remove('closing');dr.showModal();dr.scrollTop=0;dx.focus();
-      });
-    });
-    function dShut(){
-      if(!dr.open)return;
-      var done=function(){dr.classList.remove('closing');dr.close();if(dOpener)dOpener.focus({preventScroll:true})};
-      if(dStill()){done();return}
-      dr.classList.add('closing');setTimeout(done,330);
-    }
-    dx.addEventListener('click',dShut);
-    dr.addEventListener('cancel',function(e){e.preventDefault();dShut()});
-    dr.addEventListener('click',function(e){if(e.target===dr){var r=dr.getBoundingClientRect();if(e.clientX<r.left)dShut()}});
-  }
-
-  /* reading progress + contact chevron */
-  var ct=document.getElementById('contact');
-  function prog(){
-    var d=document.documentElement,max=Math.max(1,d.scrollHeight-innerHeight);
-    hd.style.setProperty('--sp',Math.min(1,scrollY/max).toFixed(4));
-    if(ct){var r=ct.getBoundingClientRect(),q=Math.min(1,Math.max(0,(innerHeight-r.top)/(innerHeight*0.7)));
-      ct.style.setProperty('--v',(still2()?0:(1-q)*Math.min(140,innerWidth*0.12)).toFixed(1)+'px')}
-  }
-  function still2(){return window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches}
-  addEventListener('scroll',prog,{passive:true});addEventListener('resize',prog);prog();
-
-  /* section joints light up as each section arrives */
-  var secEls=[].slice.call(document.querySelectorAll('.sec'));
-  if('IntersectionObserver' in window){
-    var so=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');so.unobserve(en.target)}})},{threshold:0});
-    secEls.forEach(function(el){so.observe(el)});
-  }else secEls.forEach(function(el){el.classList.add('in')});
-
-  /* scenes: progress through each tall section becomes steps */
-  var scenes=[].slice.call(document.querySelectorAll('[data-scene]'));
-  scenes.forEach(function(s){
-    var words=s.getAttribute('data-mode')==='words';
-    s._items=[].slice.call(s.querySelectorAll(words?'.w':'[data-s]'));
-    if(words)s.setAttribute('data-steps',s._items.length);
-    s._gems=[].slice.call(s.querySelectorAll('.gems span'));s._step=-2;
-  });
-  function scene(){
-    if(!root.classList.contains('scenes'))return;
-    var vh=innerHeight;
-    scenes.forEach(function(s){
-      var r=s.getBoundingClientRect(),run=Math.max(1,s.offsetHeight-vh),
-          p=Math.min(1,Math.max(0,-r.top/run)),n=+s.getAttribute('data-steps'),mode=s.getAttribute('data-mode'),st;
-      s.style.setProperty('--p',p.toFixed(3));
-      if(mode==='words'){
-        var a=+(s.getAttribute('data-from')||0),b=+(s.getAttribute('data-to')||.75),q=(p-a)/(b-a);
-        st=q<0?-1:Math.min(n-1,Math.floor(q*n));
-      }else{
-        var at=(s.getAttribute('data-at')||'').split(',').map(Number);st=0;
-        if(at.length===n){for(var k2=0;k2<n;k2++)if(p>=at[k2])st=k2}else st=Math.min(n-1,Math.floor(p*n));
-      }
-      if(st===s._step)return;s._step=st;
-      s._items.forEach(function(el,i){
-        if(mode==='words'){el.classList.toggle('lit',i<=st);return}
-        var k=+el.getAttribute('data-s');el.classList.toggle('on',k===st);el.classList.toggle('past',k<st);
-      });
-      s._gems.forEach(function(g,i){g.classList.toggle('on',i===st)});
-    });
-  }
-  addEventListener('scroll',scene,{passive:true});addEventListener('resize',scene);scene();setTimeout(scene,300);
-
-  /* galleries: diamond arrows, counter, arrow keys */
-  [].forEach.call(document.querySelectorAll('.gctl[data-for]'),function(c){
-    var t=document.getElementById(c.getAttribute('data-for')),sl=t.children,of=c.querySelector('.gof'),
-        pv=c.querySelector('.pv'),nx=c.querySelector('.nx');
-    function cur(){var x=t.scrollLeft,b=0,d=1e9;for(var i=0;i<sl.length;i++){var dd=Math.abs(sl[i].offsetLeft-sl[0].offsetLeft-x);if(dd<d){d=dd;b=i}}return b}
-    function sync(){var i=cur();of.textContent=(i+1)+' / '+sl.length;pv.disabled=t.scrollLeft<4;nx.disabled=t.scrollLeft+t.clientWidth>=t.scrollWidth-4}
-    function go(d){var i=Math.max(0,Math.min(sl.length-1,cur()+d));t.scrollTo({left:sl[i].offsetLeft-sl[0].offsetLeft,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
-    pv.addEventListener('click',function(){go(-1)});nx.addEventListener('click',function(){go(1)});
-    t.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();go(1)}else if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}});
-    var q;t.addEventListener('scroll',function(){clearTimeout(q);q=setTimeout(sync,80)},{passive:true});
-    addEventListener('resize',sync);sync();
-  });
-
-  /* if a logo can't load, show the tool's initial instead */
-  [].forEach.call(document.querySelectorAll('.ico img'),function(im){
-    function fb(){var sp=im.parentNode;sp.classList.add('mono-l');sp.setAttribute('aria-hidden','true');sp.textContent=im.getAttribute('data-l')}
-    if(im.complete&&im.naturalWidth===0)fb();else im.addEventListener('error',fb);
-  });
-
-  /* career line draws as you scroll past it */
-  var cr=document.querySelector('.career');
-  if(cr){
-    var cev=[].slice.call(cr.querySelectorAll('.ev'));
-    cr.classList.add('cr-js');
-    function cdraw(){
-      var r=cr.getBoundingClientRect(),vh=innerHeight,
-          p=Math.max(0,Math.min(1,(vh*0.75-r.top)/Math.max(1,r.height)));
-      cr.style.setProperty('--p',p.toFixed(3));
-      cev.forEach(function(el){el.classList.toggle('lit',el.getBoundingClientRect().top+8<vh*0.75)});
-    }
-    if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){cr.style.setProperty('--p','1');cev.forEach(function(el){el.classList.add('lit')})}
-    else{addEventListener('scroll',cdraw,{passive:true});addEventListener('resize',cdraw);cdraw()}
-  }
-
-  /* gentle reveal; everything stays visible if the observer never fires */
-  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if('IntersectionObserver' in window&&!reduce){
-    var rv=[].slice.call(document.querySelectorAll('.rv'));
-    var vh=innerHeight;
-    rv=rv.filter(function(el){return el.getBoundingClientRect().top>vh*0.9});
-    root.classList.add('io');
-    var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{rootMargin:'0px 0px -6% 0px',threshold:0.01});
-    document.querySelectorAll('.rv').forEach(function(el){if(rv.indexOf(el)<0)el.classList.add('in');else io.observe(el)});
-    var q=false;
-    function sweep(){q=false;rv.forEach(function(el){if(!el.classList.contains('in')&&el.getBoundingClientRect().top<innerHeight){el.classList.add('in');io.unobserve(el)}})}
-    function queue(){if(!q){q=true;setTimeout(sweep,150)}}
-    addEventListener('scroll',queue,{passive:true});addEventListener('hashchange',queue);addEventListener('resize',queue);
-    setTimeout(sweep,1200);
-  }
+  function sync(){tl.textContent=isDark()?'Light':'Dark'}
+  sync();
+  tb.addEventListener('click',function(){var n=isDark()?'light':'dark';root.setAttribute('data-theme',n);try{localStorage.setItem('ks-theme',n)}catch(e){}sync()});
+  if(mq){if(mq.addEventListener)mq.addEventListener('change',sync);else if(mq.addListener)mq.addListener(sync)}
+  var hd=document.querySelector('.hd');addEventListener('scroll',function(){hd.classList.toggle('sc',scrollY>8)},{passive:true});
 })();
 </script>
 </body>
