@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>(function(){var h=location.hash.slice(1);if(/^(about|cases|contact|fit|idea|work|offer-track|case-panel)(-h)?$/.test(h))location.replace("/ecommerce/#"+h)})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Khorrino Solutions · Customer service and cybersecurity</title>
 <meta name="description" content="Khorrino Solutions, by Miguel López: customer service and support operations for online stores, and cybersecurity services for small businesses. Each can be hired on its own.">
@@ -17,7 +18,7 @@
 <meta property="og:image:alt" content="Khorrino Solutions KS monogram">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://kuraness.com/">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <script>(function(){var r=document.documentElement;r.classList.add('js');try{var s=localStorage.getItem('ks-theme');if(s==='light'||s==='dark')r.setAttribute('data-theme',s)}catch(e){}})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -664,6 +665,7 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:none}
 .h-cs{background:var(--surface);color:var(--ink)}
 .h-cy{background:var(--graphite);color:var(--on-graphite)}
 .h-cy:focus-visible{outline-color:var(--gold)}
+.h-cy::after{content:"";position:absolute;left:-1px;top:0;bottom:0;width:2px;background:var(--gold);z-index:1}
 .h-cy::before{content:"";position:absolute;left:-7px;top:50%;width:13px;height:13px;margin-top:-6.5px;transform:rotate(45deg);background:var(--gold);z-index:1}
 .half .n{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--ink-muted)}
 .h-cy .n{color:var(--on-graphite-muted)}
@@ -710,8 +712,8 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:none}
 <main id="main">
 <h1 class="sr-only">Khorrino Solutions: Customer Service and Cybersecurity. Two services, each hired on its own.</h1>
 <nav class="intro" aria-label="Choose a service">
-  <a class="half h-cs" href="ecommerce.html"><span class="n">01</span><h2><span>Customer</span><span>Service</span></h2><span class="k">E-commerce support &amp; operations</span><p>For online stores. I improve order tracking, returns and exchanges, and make sure cases don’t get lost between the bot and the team, inside the helpdesk you already use.</p><span class="go"><span class="t">Enter<span class="lg"> Customer Service</span></span><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5"/></svg></span></a>
-  <a class="half h-cy" href="security.html"><span class="n">02</span><h2><span>Cyber</span><span>security</span></h2><span class="k">For small businesses in any sector</span><p>Account and access reviews and basic penetration testing within an agreed scope. You get a report with what we could verify, priorities and next steps.</p><span class="go"><span class="t">Enter<span class="lg"> Cybersecurity</span></span><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5"/></svg></span><span class="aside">You don’t need an online store to hire it.</span></a>
+  <a class="half h-cs" href="/ecommerce/"><span class="n">01</span><h2><span>Customer</span><span>Service</span></h2><span class="k">E-commerce support &amp; operations</span><p>For online stores. I improve order tracking, returns and exchanges, and make sure cases don’t get lost between the bot and the team, inside the helpdesk you already use.</p><span class="go"><span class="t">Enter<span class="lg"> Customer Service</span></span><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5"/></svg></span></a>
+  <a class="half h-cy" href="/security/"><span class="n">02</span><h2><span>Cyber</span><span>security</span></h2><span class="k">For small businesses in any sector</span><p>Account and access reviews and basic penetration testing within an agreed scope. You get a report with what we could verify, priorities and next steps.</p><span class="go"><span class="t">Enter<span class="lg"> Cybersecurity</span></span><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5"/></svg></span><span class="aside">You don’t need an online store to hire it.</span></a>
 </nav>
 </main>
 <script>

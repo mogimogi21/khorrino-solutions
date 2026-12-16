@@ -1,3 +1,8 @@
 versiones-anteriores/
 multipagina/
 .claude/
+
+_local/
+.DS_Store
+Thumbs.db
+desktop.ini
