@@ -469,6 +469,8 @@ html:not(.scenes) .rules-sc .pin>.wrap{padding-top:0}
 .js .close{border-top:0;clip-path:polygon(0 var(--v,0px),50% 0,100% var(--v,0px),100% 100%,0 100%)}
 
 @media (max-width:560px){.top>.lk{display:none}}
+.svc{display:none}
+@media (max-width:560px){.svc{display:block;border-bottom:1px solid var(--line)}.svc .wrap{display:flex;justify-content:space-between;align-items:center;gap:var(--s4)}.svc a{min-height:44px;display:inline-flex;align-items:center;gap:var(--s2);font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-weight:500;color:var(--ink-muted);text-decoration:none}.svc a:hover{color:var(--ink)}.svc a.go{color:var(--gold-ink)}.svc svg{width:12px;height:12px}}
 
 /* offer detail: a "See more" diamond opens a side panel */
 .slide .more{align-self:flex-start;margin-top:var(--s4);display:inline-flex;align-items:center;gap:var(--s2);min-height:44px;padding:0;background:none;border:0;cursor:pointer;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-weight:500;color:var(--ink)}
@@ -630,6 +632,7 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:none}
   .tk-bar{padding:var(--s3) var(--s4)}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfessionalService","@id":"https://khorrino.com/#org","name":"Khorrino Solutions","url":"https://khorrino.com/"},{"@type":"Service","@id":"https://khorrino.com/ecommerce/#service","name":"Customer service operations for online stores","serviceType":"E-commerce customer support operations","url":"https://khorrino.com/ecommerce/","provider":{"@id":"https://khorrino.com/#org"}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -645,18 +648,19 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:none}
   <div class="wrap menu-in">
     <div class="menu-top"><a class="brand" href="/" aria-label="Khorrino Solutions, home"><svg class="mark" viewBox="0 0 210 100" aria-hidden="true"><g fill="currentColor"><polygon points="0,0 26,0 26,48 0,74"/><polygon points="78,0 114,0 14,100 0,100 0,78"/><polygon points="59,59 100,100 68,100 43,75"/></g><polygon fill="var(--gold)" points="122,0 210,0 188,22 131,22 114,39 194,39 204,49 204,90 194,100 108,100 86,78 182,78 182,61 69,61 65,57"/></svg><span class="wm">Khorrino</span><span class="mono">Solutions</span></a><button class="mb" id="menu-x" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 22.5 12 12 22.5 1.5 12Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M9 9l6 6M15 9l-6 6" stroke="var(--gold)" stroke-width="1.6"/></svg><span>Close</span></button></div>
     <nav aria-label="Sections"><ol><li style="--i:0"><a href="#idea"><span class="n">01</span><span class="t">Idea</span></a></li><li style="--i:1"><a href="#work"><span class="n">02</span><span class="t">Offer</span></a></li><li style="--i:2"><a href="#cases"><span class="n">03</span><span class="t">Cases</span></a></li><li style="--i:3"><a href="#fit"><span class="n">04</span><span class="t">Fit</span></a></li><li style="--i:4"><a href="#about"><span class="n">05</span><span class="t">About</span></a></li><li style="--i:5"><a href="#contact"><span class="n">06</span><span class="t">Contact</span></a></li><li style="--i:6"><a href="/security/"><span class="n">→</span><span class="t">Cybersecurity</span></a></li></ol></nav>
-    <div class="menu-foot" style="--i:7"><a href="mailto:migue@khorrino.com?subject=One%20case">migue@khorrino.com</a><a href="https://www.linkedin.com/in/milpz" rel="noopener">LinkedIn</a><span>Madrid · CET</span></div>
+    <div class="menu-foot" style="--i:7"><a href="mailto:migue@khorrino.com?subject=One%20case&amp;body=What%20is%20not%20working%3A%0D%0A%0D%0AStore%20platform%20and%20helpdesk%3A%0D%0A%0D%0AOne%20example%20(anonymized%20is%20fine)%3A%0D%0A">migue@khorrino.com</a><a href="https://www.linkedin.com/in/milpz" rel="noopener">LinkedIn</a><span>Madrid · CET</span></div>
   </div>
 </dialog>
 
 <main id="main">
+<nav class="svc" aria-label="Other service"><div class="wrap"><a href="#contact">Contact</a><a class="go" href="/security/">Cybersecurity<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5"/></svg></a></div></nav>
 
 <section class="hero-sc" aria-labelledby="h1">
   <div class="wrap hero">
     <div class="full">
           <h1 id="h1" class="hl"><span class="b1 ld" style="--i:0">The bot answers what's known.</span> <span class="b2 ld" style="--i:2">A person <em class="s">owns</em> the rest.</span></h1>
           <p class="who ld" style="--i:4">I’m Miguel López. I help ecommerce teams improve order tracking, returns, and exchanges, and make sure cases don’t get lost between the bot and the team.</p>
-          <a class="btn ld" style="--i:5" href="#contact">Tell me what's stuck
+          <a class="btn ld" style="--i:5" href="#contact">Send me one case
             <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5"/></svg></a>
           <a class="see ld" style="--i:5" href="#cases">See a case<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M7 1v12M2 8l5 5 5-5"/></svg></a>
           <p class="desk ld" style="--i:6">I work inside the helpdesk you already use: Gorgias, Zendesk and others.</p>
@@ -727,28 +731,28 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:none}
         <template class="more-t"><p class="label">Post-purchase</p><h3>Coordinates the next step.</h3><div class="dblk"><p class="label">Cases it covers</p><ul class="dl"><li>Where is my order</li><li>Damaged or wrong item</li><li>Exchanges and returns</li><li>Refund requests</li><li>Complaints</li></ul></div><div class="dblk"><p class="label">How a case moves</p><ol class="dsteps"><li><span class="n">01</span>The bot collects the order, photos and tracking.</li><li><span class="n">02</span>One person receives it, with everything in one place.</li><li><span class="n">03</span>The customer hears what happens next.</li><li><span class="n">04</span>The case closes when the solution is confirmed.</li></ol></div><div class="dblk"><p class="label">Usually in</p><p class="dtools">Shopify for orders · Reveni for returns · Slack to reach your team</p></div></template>
       </li>
       <li class="slide">
-        <p class="label">Way to work</p>
+        <p class="label">How I work</p>
         <h3>Setup</h3>
         <p class="sp">I build the bot rules, the handoff and the case routines inside your helpdesk and document them. Your team runs them.</p>
         <p class="get"><span class="label">You get</span>A working setup and written documentation that your team keeps.</p>
         <button type="button" class="more" aria-haspopup="dialog"><span>See more</span><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1 13 7 7 13 1 7Z" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M7 4.5v5M4.5 7h5" stroke="var(--gold)" stroke-width="1.2"/></svg></button>
-        <template class="more-t"><p class="label">Way to work</p><h3>Setup</h3><div class="dblk"><p class="label">How it goes</p><ol class="dsteps"><li><span class="n">01</span>You tell me what's stuck, in a few lines.</li><li><span class="n">02</span>We go through one real case together, anonymized.</li><li><span class="n">03</span>I build the bot rules, the handoff and the case routines in your helpdesk.</li><li><span class="n">04</span>I write it all down and hand it to your team.</li></ol></div></template>
+        <template class="more-t"><p class="label">How I work</p><h3>Setup</h3><div class="dblk"><p class="label">How it goes</p><ol class="dsteps"><li><span class="n">01</span>You tell me what's stuck, in a few lines.</li><li><span class="n">02</span>We go through one real case together, anonymized.</li><li><span class="n">03</span>I build the bot rules, the handoff and the case routines in your helpdesk.</li><li><span class="n">04</span>I write it all down and hand it to your team.</li></ol></div></template>
       </li>
       <li class="slide">
-        <p class="label">Way to work</p>
+        <p class="label">How I work</p>
         <h3>Ongoing</h3>
         <p class="sp">I run one area day-to-day, such as returns or incidents, inside your tools.</p>
         <p class="get"><span class="label">You get</span>One person who owns those cases until each solution is confirmed.</p>
         <button type="button" class="more" aria-haspopup="dialog"><span>See more</span><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1 13 7 7 13 1 7Z" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M7 4.5v5M4.5 7h5" stroke="var(--gold)" stroke-width="1.2"/></svg></button>
-        <template class="more-t"><p class="label">Way to work</p><h3>Ongoing</h3><div class="dblk"><p class="label">How it goes</p><ol class="dsteps"><li><span class="n">01</span>We pick one area, such as returns or incidents.</li><li><span class="n">02</span>I work it inside your tools, under your rules.</li><li><span class="n">03</span>I own each case until the solution is confirmed.</li><li><span class="n">04</span>I tell you what keeps repeating, so it can be fixed at the source.</li></ol></div></template>
+        <template class="more-t"><p class="label">How I work</p><h3>Ongoing</h3><div class="dblk"><p class="label">How it goes</p><ol class="dsteps"><li><span class="n">01</span>We pick one area, such as returns or incidents.</li><li><span class="n">02</span>I work it inside your tools, under your rules.</li><li><span class="n">03</span>I own each case until the solution is confirmed.</li><li><span class="n">04</span>I tell you what keeps repeating, so it can be fixed at the source.</li></ol></div></template>
       </li>
       <li class="slide">
-        <p class="label">Way to work</p>
-        <h3>Mixed</h3>
+        <p class="label">How I work</p>
+        <h3>Combined</h3>
         <p class="sp">Part setup, part ongoing, shaped around your team and what's stuck.</p>
         <p class="get"><span class="label">You get</span>The mix we agree on, written down.</p>
         <button type="button" class="more" aria-haspopup="dialog"><span>See more</span><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1 13 7 7 13 1 7Z" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M7 4.5v5M4.5 7h5" stroke="var(--gold)" stroke-width="1.2"/></svg></button>
-        <template class="more-t"><p class="label">Way to work</p><h3>Mixed</h3><div class="dblk"><p class="label">How it goes</p><ol class="dsteps"><li><span class="n">01</span>We look at what's stuck and what your team already does well.</li><li><span class="n">02</span>I set up the parts your team will run.</li><li><span class="n">03</span>I take on the part you'd rather hand over.</li><li><span class="n">04</span>We write down who owns what.</li></ol></div></template>
+        <template class="more-t"><p class="label">How I work</p><h3>Combined</h3><div class="dblk"><p class="label">How it goes</p><ol class="dsteps"><li><span class="n">01</span>We look at what's stuck and what your team already does well.</li><li><span class="n">02</span>I set up the parts your team will run.</li><li><span class="n">03</span>I take on the part you'd rather hand over.</li><li><span class="n">04</span>We write down who owns what.</li></ol></div></template>
       </li>
     </ul>
     <p class="terms rv">What I handle, what I can access and how money decisions are made: each brand and I agree on all three.</p>
@@ -860,7 +864,7 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:none}
     <p class="label">Contact</p>
     <h2 id="contact-h" class="rv">Send me one <em class="s">case</em>.</h2>
     <p class="lead rv">Send a few lines and one example. Anonymized is fine.</p>
-    <a class="mail rv" href="mailto:migue@khorrino.com?subject=One%20case">migue@khorrino.com</a>
+    <a class="mail rv" href="mailto:migue@khorrino.com?subject=One%20case&amp;body=What%20is%20not%20working%3A%0D%0A%0D%0AStore%20platform%20and%20helpdesk%3A%0D%0A%0D%0AOne%20example%20(anonymized%20is%20fine)%3A%0D%0A">migue@khorrino.com</a>
     <dl class="cinfo rv">
       <div><dt class="label">LinkedIn</dt><dd><a href="https://www.linkedin.com/in/milpz" rel="noopener">linkedin.com/in/milpz</a></dd></div>
       <div><dt class="label">Based in</dt><dd>Madrid, Spain · CET</dd></div>
