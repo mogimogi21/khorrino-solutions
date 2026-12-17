@@ -5,8 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Khorrino Solutions · Cybersecurity Services</title>
 <meta name="description" content="Cybersecurity tailored to online stores: access reviews of your store admin, apps and helpdesk, and scoped tests of what you control. Also for small businesses in any sector.">
-<meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#141517" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" id="tc" content="#141517">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Khorrino Solutions · Cybersecurity Services">
 <meta property="og:description" content="Cybersecurity tailored to online stores: access reviews of your store admin, apps and helpdesk, and scoped tests of what you control. Also for small businesses in any sector.">
@@ -18,7 +17,7 @@
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://kuraness.com/security/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<script>(function(){var r=document.documentElement;r.classList.add('js');try{var s=localStorage.getItem('ks-theme');if(s==='light'||s==='dark')r.setAttribute('data-theme',s)}catch(e){}})();</script>
+<script>(function(){var r=document.documentElement;r.classList.add('js');var t='dark';try{var s=localStorage.getItem('ks-theme-sec');if(s==='light'||s==='dark')t=s}catch(e){}r.setAttribute('data-theme',t)})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Michroma&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -655,85 +654,308 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:none}
 .soon{margin-top:var(--s8);font-size:14px;color:var(--ink-muted)}
 .about-s{font-size:18px;line-height:1.6;max-width:60ch}
 @media (max-width:720px){.paths,.svc-l{grid-template-columns:1fr}.gate{min-height:0;padding-top:var(--s12);padding-bottom:var(--s12)}}
+
+/* ===== cybersecurity page: the dark side of the split ===== */
+@media (min-width:721px){.sec-hero{min-height:calc(92svh - 72px)}}
+.sec-hero .hl{font-size:clamp(40px,6vw,84px);max-width:15ch;text-wrap:balance}
+.sec-hero .who{max-width:44ch}
+.ey{display:inline-flex;align-items:center;gap:10px;margin-bottom:var(--s6);font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-ink)}
+.ey::before{content:"";width:8px;height:8px;transform:rotate(45deg);background:var(--gold)}
+
+/* yin-yang: two ways in, one light half and one dark half */
+.yy-wrap{padding:var(--sec) 0 0;border-top:1px solid var(--line)}
+.yy-wrap .sec-h{margin-bottom:var(--s8)}
+.yy{display:flex;min-height:min(78svh,720px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.yy a{position:relative;flex:1 1 0;min-width:0;display:flex;flex-direction:column;justify-content:center;padding:var(--s16) clamp(20px,6vw,96px);text-decoration:none;transition:flex-grow .7s cubic-bezier(.2,.7,.2,1)}
+.yy a:hover,.yy a:focus-visible{flex-grow:1.3}
+.yy .lt{background:#f7f6f2;color:#1f2023}
+.yy .dk{background:#050506;color:#f2f0ea;box-shadow:inset 0 0 0 1px #303236}
+.yy .dk::after{content:"";position:absolute;left:-1px;top:0;bottom:0;width:2px;background:var(--gold);z-index:1}
+.yy .dk::before{content:"";position:absolute;left:-7px;top:50%;width:13px;height:13px;margin-top:-6.5px;transform:rotate(45deg);background:var(--gold);z-index:2}
+.yy .n{font-family:var(--mono);font-size:12px;letter-spacing:.06em;opacity:.7}
+.yy h3{margin-top:var(--s4);font-size:clamp(34px,4.8vw,68px);line-height:.98;letter-spacing:-.05em;font-weight:500;color:inherit}
+.yy h3 span{display:block}
+.yy .k{margin-top:var(--s4);font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.yy .lt .k{color:#7a5c12}.yy .dk .k{color:#d4b14f}
+.yy p{margin-top:var(--s4);max-width:36ch;font-size:16px;line-height:1.55;opacity:.78}
+.yy .go{margin-top:var(--s6);display:inline-flex;align-items:center;gap:var(--s3);font-weight:500}
+.yy .go .t{text-decoration:underline;text-underline-offset:6px;text-decoration-color:#c9a43a}
+.yy .go svg{width:14px;height:14px;transition:transform .3s ease}
+.yy a:hover .go svg{transform:translateX(5px)}
+.yy .lt:focus-visible{outline-color:#7a5c12;outline-offset:-6px}.yy .dk:focus-visible{outline-color:#d4b14f;outline-offset:-6px}
+
+/* the big line lights word by word as it crosses the screen */
+.lw-sec{padding:var(--sec) 0;border-top:1px solid var(--line)}
+.js .bigline.lw .w{color:var(--line)}
+.js .bigline.lw .w.lit{color:var(--ink)}
+.js .bigline.lw .w.g.lit{color:var(--gold-ink)}
+
+/* finding demo: an example finding as the report shows it */
+.fd{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--s8);align-items:start;margin-top:var(--s8)}
+.fd-side .fit-p{font-size:18px}
+.fd-side .ctabs{margin-top:var(--s6)}
+.fd-steps{margin-top:var(--s8);border-top:1px solid var(--line)}
+.fd-steps li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:var(--s2);padding:var(--s3) 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--ink-muted)}
+.fd-steps .n{font-family:var(--mono);font-size:12px;line-height:24px;color:var(--gold-ink)}
+.fpanel[hidden]{display:none}
+.fpanel .tk{animation:msg .45s cubic-bezier(.2,.7,.2,1) both}
+.sev{display:inline-flex;align-items:center;gap:6px;min-height:22px;padding:0 var(--s2);border-radius:var(--r-sm);font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+.sev::before{content:"";width:6px;height:6px;transform:rotate(45deg);background:currentColor}
+.sev.hi{background:var(--caution-soft);color:var(--caution-ink)}
+.sev.md{background:var(--gold-soft);color:var(--gold-ink)}
+.acc{width:100%;border-collapse:collapse;margin:var(--s4) 0;font-size:14px}
+.acc th{text-align:left;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;font-weight:500;color:var(--ink-muted);padding:var(--s2) var(--s2) var(--s2) 0;border-bottom:1px solid var(--line)}
+.acc td{padding:var(--s2) var(--s2) var(--s2) 0;border-bottom:1px solid var(--line);vertical-align:top}
+.acc tr.flag td{color:var(--caution-ink)}
+.acc tr.flag td:first-child{font-weight:500}
+.fict-n{margin-top:var(--s4);font-size:13px;color:var(--ink-muted)}
+
+/* general: two service cards */
+.svc2 .card .label{color:var(--gold-ink)}
+.svc2 .card .ex li{grid-template-columns:22px minmax(0,1fr)}
+.svc2 .card .ex li::before{content:"";width:7px;height:7px;margin-top:8px;transform:rotate(45deg);border:1px solid var(--gold)}
+
+/* how it works rail */
+.rail.how li::before{transform:rotate(45deg);border-radius:0;border-color:var(--gold)}
+.io .rail.how li.rv.in::before{background:var(--gold);transition:background-color .4s ease .3s}
+
+.limits{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--s6);margin-top:var(--s12)}
+.limits>div{padding:var(--s6);border:1px solid var(--line);border-radius:var(--r-md);background:var(--surface-raised)}
+.limits .label{display:block;margin-bottom:var(--s3)}
+.limits ul li{position:relative;padding:var(--s1) 0 var(--s1) var(--s6);font-size:15px;line-height:1.5}
+.limits ul li::before{content:"";position:absolute;left:2px;top:.75em;width:7px;height:7px;transform:rotate(45deg);border:1px solid var(--gold)}
+.limits .no li::before{border-color:var(--line-strong)}
+.limits .no li{color:var(--ink-muted)}
+
+.top .lk{white-space:nowrap}
+.fd-h{font-size:12px;letter-spacing:.06em}
+html:not(.js) #findings .ctabs{display:none}
+@media (max-width:560px){.top>.lk[href="#contact"]{display:inline-flex}}
+@media (max-width:400px){.acc{table-layout:fixed}.acc th,.acc td{overflow-wrap:anywhere;padding-right:var(--s1)}.acc th{letter-spacing:0}}
+@media (max-width:1040px){.top .lk.x{display:none}}
+@media (max-width:960px){.fd{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:720px){
+  .yy{min-height:0}
+  .yy a{padding:var(--s12) var(--s4)}
+  .yy a:hover,.yy a:focus-visible{flex-grow:1}
+  .yy h3{font-size:clamp(26px,8vw,40px)}
+  .yy p{display:none}
+  .yy .k{font-size:10px;line-height:1.5}
+  .yy .go .lg{display:none}
+  .limits{grid-template-columns:minmax(0,1fr)}
+  .acc{font-size:13px}
+}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="hd" id="top"><div class="wrap top">
   <a class="brand" href="/" aria-label="Khorrino Solutions, home"><svg class="mark" viewBox="0 0 210 100" aria-hidden="true"><g fill="currentColor"><polygon points="0,0 26,0 26,48 0,74"/><polygon points="78,0 114,0 14,100 0,100 0,78"/><polygon points="59,59 100,100 68,100 43,75"/></g><polygon fill="var(--gold)" points="122,0 210,0 188,22 131,22 114,39 194,39 204,49 204,90 194,100 108,100 86,78 182,78 182,61 69,61 65,57"/></svg><span class="wm">Khorrino</span><span class="mono">Solutions</span></a>
   <span class="sp"></span>
-  <a class="lk" href="#stores">Stores</a><a class="lk" href="#services">General</a><a class="lk" href="#how">How it works</a><a class="lk" href="/ecommerce/">Customer Service</a><a class="lk" href="#contact">Contact</a>
+  <a class="lk x" href="#stores">Stores</a><a class="lk x" href="#services">General</a><a class="lk x" href="#how">How it works</a><a class="lk" href="/ecommerce/">Customer Service</a><a class="lk" href="#contact">Contact</a>
   <button class="tt" id="theme" type="button"><span class="sr-only">Switch to </span><span id="tt-l">Dark</span><span class="sr-only"> theme</span></button>
-</div></header>
+</div><span class="prog" aria-hidden="true"></span></header>
 <main id="main">
-<section class="wrap page-h" aria-labelledby="h1">
-  <p class="label">Cybersecurity Services</p>
-  <h1 id="h1">Find the gaps that put your store and your customers’ <em class="s">data</em> at risk.</h1>
-  <p class="sub">Cybersecurity tailored to online stores. I check who can get into your store admin, apps and helpdesk, and test the parts you control within a scope agreed in writing, so you can fix the weak spots before someone uses them.</p>
+<section class="wrap hero sec-hero" aria-labelledby="h1">
+  <div class="full">
+    <p class="ey ld">Cybersecurity Services</p>
+    <h1 id="h1" class="hl ld" style="--i:1">Find the gaps that put your store and your customers’ <em class="s">data</em> at risk.</h1>
+    <p class="who ld" style="--i:2">Cybersecurity tailored to online stores, and for small businesses in any sector. I check who can get in, what they can see, and test what you control.</p>
+    <a class="btn ld" style="--i:3" href="#stores">See what I check<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M7 1v12M2 8l5 5 5-5"/></svg></a>
+    <p class="desk ld" style="--i:4">Nothing is reviewed or tested until you approve the scope in writing.</p>
+    <span class="drop" aria-hidden="true"></span>
+  </div>
 </section>
+
+<section class="yy-wrap" aria-labelledby="yy-h">
+  <div class="wrap">
+    <div class="sec-h rv">
+      <p class="label">Two ways in</p>
+      <h2 id="yy-h">Start where your business is.</h2>
+    </div>
+  </div>
+  <nav class="yy" aria-label="Choose a cybersecurity service">
+    <a class="lt" href="#stores"><span class="n">01 · Specialization</span><h3><span>Online</span><span>stores</span></h3><span class="k">Shopify, WooCommerce and similar</span><p>Store admin, staff accounts, installed apps and the helpdesk: everyone and everything that can reach your customers’ data.</p><span class="go"><span class="t">See<span class="lg"> store security</span></span><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5"/></svg></span></a>
+    <a class="dk" href="#services"><span class="n">02 · Any sector</span><h3><span>Small</span><span>business</span></h3><span class="k">No online store needed</span><p>Email, cloud storage, shared drives and admin panels: who has access, and where the systems you choose can be broken into.</p><span class="go"><span class="t">See<span class="lg"> general security</span></span><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5"/></svg></span></a>
+  </nav>
+</section>
+
+<section class="lw-sec" aria-label="What a review answers">
+  <div class="wrap">
+    <p class="bigline lw"><span class="w">Who</span> <span class="w">can</span> <span class="w">get</span> <span class="w">in.</span> <span class="w">What</span> <span class="w">they</span> <span class="w">can</span> <span class="w">see.</span> <span class="w">Where</span> <span class="w">it</span> <span class="w g">breaks.</span></p>
+    <span class="bigrule" aria-hidden="true"></span>
+  </div>
+</section>
+
 <section class="sec" id="stores" aria-labelledby="stores-h">
   <div class="wrap">
-    <div class="sec-h">
+    <div class="sec-h rv">
       <p class="label">Specialization · Online stores</p>
       <h2 id="stores-h">Cybersecurity tailored to your store.</h2>
+      <p class="intro">A store holds customer names, addresses, emails and order history, and many people and tools can reach them: staff, former freelancers, installed apps, the helpdesk. Whatever your platform takes care of, deciding who has access and what your apps can read is up to you. That is what I review.</p>
     </div>
-    <p class="fit-p">A store holds customer names, addresses, emails and order history, and many people and tools can reach them: staff, former freelancers, installed apps, the helpdesk. Whatever your platform takes care of, deciding who has access and what your apps can read is up to you. That is what I review.</p>
-    <ul class="svc-l" style="margin-top:var(--s8)">
-      <li><p class="label">01 · Access</p><h3>Store admin and staff accounts</h3><p>Every staff and collaborator account: its role and permissions, whether two-step sign-in is required or in use, and whether people who have left can still get in.</p></li>
-      <li><p class="label">02 · Access</p><h3>Apps and integrations</h3><p>Each installed app and connected tool: what store data it can read or change, whether you still use it, and a note on whether to keep it.</p></li>
-      <li><p class="label">03 · Access</p><h3>Helpdesk and shared tools</h3><p>Who can see customer conversations, addresses and order details in your helpdesk, inboxes and shared files, and who can refund or edit orders from there.</p></li>
-      <li><p class="label">04 · Testing</p><h3>Scoped tests on what you control</h3><p>Tests only on what you built or host yourself, such as custom apps, your own forms and integrations, within a scope agreed in writing. Anything that could affect checkout or live orders is tested on a separate test store, never on the live one. I never test the store platform itself or apps you don’t own.</p></li>
-    </ul>
-    <div class="stand">
-      <p class="label">What you get</p>
-      <p>A written report. Each finding names the account, app or setting it affects and how I verified it, is ranked by what to fix first, and points to where you change it in your admin. Anything I could not confirm is marked as unconfirmed.</p>
+    <ol class="rules rules4">
+      <li class="rv" style="--d:0"><span class="n label">01 · Access</span><h3>Admin and staff</h3><p>Every staff and collaborator account: its role and permissions, whether two-step sign-in is required or in use, and whether people who have left can still get in.</p></li>
+      <li class="rv" style="--d:1"><span class="n label">02 · Access</span><h3>Apps</h3><p>Each installed app and connected tool: what store data it can read or change, whether you still use it, and a note on whether to keep it.</p></li>
+      <li class="rv" style="--d:2"><span class="n label">03 · Access</span><h3>Helpdesk</h3><p>Who can see customer conversations, addresses and order details in your helpdesk, inboxes and shared files, and who can refund or edit orders from there.</p></li>
+      <li class="rv" style="--d:3"><span class="n label">04 · Testing</span><h3>Tests</h3><p>Only on what you built or host yourself, such as custom apps, your own forms and integrations, within a written scope. Anything that could touch live orders is tested only on a test store, if you have one. I never test the store platform itself or apps you don’t own.</p></li>
+    </ol>
+
+    <div class="fd" id="findings">
+      <div class="fd-side rv">
+        <h3 class="label fd-h">What a finding looks like</h3>
+        <p class="fit-p" style="margin-top:var(--s3)">Every finding in the report names what it affects, how I verified it, how urgent it is and where you fix it.</p>
+        <div class="ctabs" role="group" aria-label="Example findings">
+          <button type="button" aria-pressed="true" aria-controls="fp0" data-f="0"><span class="n mono">01</span>Staff access</button>
+          <button type="button" aria-pressed="false" aria-controls="fp1" data-f="1"><span class="n mono">02</span>App permissions</button>
+          <button type="button" aria-pressed="false" aria-controls="fp2" data-f="2"><span class="n mono">03</span>Helpdesk</button>
+        </div>
+        <ol class="fd-steps">
+          <li><span class="n">01</span><span>What it affects: the account, app or setting.</span></li>
+          <li><span class="n">02</span><span>How it was verified, or marked as unconfirmed.</span></li>
+          <li><span class="n">03</span><span>What to fix first, and where in your admin.</span></li>
+        </ol>
+      </div>
+      <div class="fd-main rv" aria-live="polite">
+        <div class="fpanel" id="fp0" data-p="0">
+          <article class="tk">
+            <div class="tk-bar mono"><span>Access review · Store admin</span><span>Finding 01</span></div>
+            <div class="tk-in">
+              <div class="tk-id mono"><span class="sev hi">Fix first</span><span>Verified</span></div>
+              <h4>A former freelancer still has full admin access.</h4>
+              <table class="acc">
+                <thead><tr><th>Account</th><th>Role</th><th>Last sign-in</th><th>Two-step</th></tr></thead>
+                <tbody>
+                  <tr><td>Owner</td><td>Owner</td><td>Today</td><td>On</td></tr>
+                  <tr><td>Support lead</td><td>Staff · orders</td><td>Yesterday</td><td>On</td></tr>
+                  <tr class="flag"><td>Ex-freelancer</td><td>Staff · all permissions</td><td>94 days ago</td><td>Off</td></tr>
+                </tbody>
+              </table>
+              <dl><dt>Verified by</dt><dd>Staff list reviewed with the owner, plus admin settings</dd><dt>Fix in</dt><dd>Settings › Users (Shopify) · Users (WordPress)</dd></dl>
+              <div class="note"><span class="label">Next step</span>Remove the account, then require two-step sign-in for every staff member.</div>
+            </div>
+          </article>
+        </div>
+        <div class="fpanel" id="fp1" data-p="1">
+          <article class="tk">
+            <div class="tk-bar mono"><span>Access review · Apps</span><span>Finding 02</span></div>
+            <div class="tk-in">
+              <div class="tk-id mono"><span class="sev md">Fix soon</span><span>Verified</span></div>
+              <h4>An app you stopped using can still read every customer and order.</h4>
+              <table class="acc">
+                <thead><tr><th>App</th><th>Can read</th><th>In use</th></tr></thead>
+                <tbody>
+                  <tr><td>Reviews app</td><td>Products, orders</td><td>Yes</td></tr>
+                  <tr><td>Shipping app</td><td>Orders, addresses</td><td>Yes</td></tr>
+                  <tr class="flag"><td>Old pop-up app</td><td>Customers, orders</td><td>No</td></tr>
+                </tbody>
+              </table>
+              <dl><dt>Verified by</dt><dd>App list and granted permissions in the admin</dd><dt>Fix in</dt><dd>Settings › Apps and sales channels (Shopify) · Plugins (WordPress)</dd></dl>
+              <div class="note"><span class="label">Next step</span>Uninstall it, and check whether it left code in your theme.</div>
+            </div>
+          </article>
+        </div>
+        <div class="fpanel" id="fp2" data-p="2">
+          <article class="tk">
+            <div class="tk-bar mono"><span>Access review · Helpdesk</span><span>Finding 03</span></div>
+            <div class="tk-in">
+              <div class="tk-id mono"><span class="sev md">Fix soon</span><span>Unconfirmed</span></div>
+              <h4>Agent role settings appear to let every agent issue refunds, not only the team lead.</h4>
+              <table class="acc">
+                <thead><tr><th>Role</th><th>Sees</th><th>Can refund</th></tr></thead>
+                <tbody>
+                  <tr><td>Team lead</td><td>All tickets</td><td>Yes</td></tr>
+                  <tr class="flag"><td>Agent (4)</td><td>All tickets</td><td>Yes</td></tr>
+                  <tr><td>Temp agent</td><td>Assigned tickets</td><td>No</td></tr>
+                </tbody>
+              </table>
+              <dl><dt>Verified by</dt><dd>Role settings read; not tested with an agent account</dd><dt>Fix in</dt><dd>Helpdesk › Roles, and the store integration settings</dd></dl>
+              <div class="note"><span class="label">Next step</span>Confirm with an agent login, then limit refunds to the lead role.</div>
+            </div>
+          </article>
+        </div>
+        <p class="fict-n">Illustrative examples with a fictional store. Not a client.</p>
+      </div>
     </div>
-    <p class="soon">Why stores: before security, I spent years in ecommerce operations, so I know how a store’s admin, apps and helpdesk fit together.</p>
   </div>
 </section>
+
 <section class="sec" id="services" aria-labelledby="services-h">
   <div class="wrap">
-    <div class="sec-h">
+    <div class="sec-h rv">
       <p class="label">For any small business</p>
       <h2 id="services-h">General cybersecurity.</h2>
+      <p class="intro">Not an online store? I help small businesses in any sector review who has access to their systems and find security weaknesses through scoped testing. It is hired on its own, separate from Customer Service.</p>
     </div>
-    <p class="fit-p">Not an online store? I help small businesses in any sector review who has access to their systems and find security weaknesses through scoped testing. I document what I find, rank what needs attention, and explain what to fix next. It is hired on its own, separate from Customer Service.</p>
-    <ul class="svc-l" style="margin-top:var(--s8)">
-      <li><p class="label">Service 01</p><h3>Account &amp; Access Reviews</h3><p>A review of the accounts, roles and permissions in the systems you choose, such as email, cloud storage, shared drives and admin panels: who has access, to what, whether old accounts are still active, and whether two-step sign-in is in use.</p></li>
-      <li><p class="label">Service 02</p><h3>Basic Penetration Testing</h3><p>Tests on the systems you choose, within a scope agreed in writing before anything starts: what is included, what is tested, when, and what is off limits. A common starting point is what faces the internet, such as your website and login pages.</p></li>
-    </ul>
-    <div class="stand">
-      <p class="label">What you get</p>
-      <p>A written report with the findings I could verify, ranked by what to fix first, and clear next steps for each.</p>
+    <div class="duo svc2">
+      <article class="card rv">
+        <span class="label">Service 01</span>
+        <h3>Account &amp; Access Reviews</h3>
+        <p>A review of the accounts, roles and permissions in the systems you choose: who has access, to what, and whether that access still makes sense.</p>
+        <div class="ex"><span class="label">What I look at</span><ul>
+          <li><p>Email, cloud storage and shared drives</p></li>
+          <li><p>Admin panels and business tools</p></li>
+          <li><p>Old accounts that are still active</p></li>
+          <li><p>Whether two-step sign-in is in use</p></li>
+        </ul></div>
+        <p class="foot-n">You get a list of accounts and permissions to change, in order.</p>
+      </article>
+      <article class="card rv">
+        <span class="label">Service 02</span>
+        <h3>Basic Penetration Testing</h3>
+        <p>Tests on the systems you choose, within a scope agreed in writing before anything starts: what is included, what is tested, when, and what is off limits.</p>
+        <div class="ex"><span class="label">A common starting point</span><ul>
+          <li><p>Your website and what faces the internet</p></li>
+          <li><p>Login pages and forms you run</p></li>
+          <li><p>Only systems you own or can authorize</p></li>
+          <li><p>Dates and limits agreed in writing</p></li>
+        </ul></div>
+        <p class="foot-n">You get the findings I could verify, ranked by what to fix first.</p>
+      </article>
     </div>
   </div>
 </section>
+
 <section class="sec" id="how" aria-labelledby="how-h">
   <div class="wrap">
-    <div class="sec-h">
+    <div class="sec-h rv">
       <p class="label">How it works</p>
       <h2 id="how-h">Four steps, starting with a written scope.</h2>
     </div>
-    <ul class="svc-l">
-      <li><p class="label">01 · Scope</p><h3>Agree what’s included</h3><p>You tell me what you run. I propose what to review and test, what is off limits, and when. Nothing starts until you approve the scope in writing.</p></li>
-      <li><p class="label">02 · Access</p><h3>Only the access needed</h3><p>You give me a staff or collaborator account with only the permissions the review needs. No owner login, no shared passwords.</p></li>
-      <li><p class="label">03 · Review and tests</p><h3>The work itself</h3><p>I go through accounts, apps and settings, and run the agreed tests. If I find something serious, I tell you right away instead of waiting for the report.</p></li>
-      <li><p class="label">04 · Report</p><h3>What to fix next</h3><p>You get the written report with verified findings, what to fix first and next steps, and I answer your questions about it by email.</p></li>
-    </ul>
-    <div class="stand">
-      <p class="label">Scope and limits</p>
-      <p>A review and scoped tests find and rank weaknesses at one point in time. They cannot prove a store or system is secure, and no one can promise it will never be attacked. I only test systems you own or are authorized to approve, with your written permission, and never anything run by your store platform or other third parties. This is not a formal PCI or compliance assessment.</p>
+    <ol class="rail how">
+      <li class="rv"><h3>Scope</h3><p>You tell me what you run. I propose what to review and test, what is off limits, and when. Nothing starts until you approve it in writing.</p></li>
+      <li class="rv"><h3>Access</h3><p>A staff or collaborator account with only the permissions the review needs. Where only the owner can see a setting, we check it together. No owner login, no shared passwords.</p></li>
+      <li class="rv"><h3>Review</h3><p>I go through accounts, apps and settings, and run the agreed tests. Anything serious, I tell you by email without waiting for the report.</p></li>
+      <li class="rv"><h3>Report</h3><p>Verified findings, what to fix first and next steps, and I answer your questions about the report by email.</p></li>
+    </ol>
+    <div class="limits">
+      <div class="rv"><span class="label">Always</span><ul>
+        <li>A written scope you approve first</li>
+        <li>Only systems you own or can authorize</li>
+        <li>Anything that could touch live orders tested only on a test store, if you have one; otherwise it stays out of scope</li>
+        <li>Unconfirmed findings marked as unconfirmed</li>
+      </ul></div>
+      <div class="rv no"><span class="label">Never</span><ul>
+        <li>Testing the store platform itself or apps you don’t own</li>
+        <li>Your owner login or shared passwords</li>
+        <li>A promise that you can never be attacked</li>
+        <li>A formal PCI or compliance assessment</li>
+      </ul></div>
     </div>
   </div>
 </section>
+
 <section class="sec" id="about" aria-labelledby="about-h">
   <div class="wrap">
-    <div class="sec-h">
+    <div class="sec-h rv">
       <p class="label">About</p>
-      <h2 id="about-h">Miguel López</h2>
+      <h2 id="about-h">Security from someone who knows how stores run.</h2>
     </div>
-    <p class="about-s">I’ve completed initial training in cybersecurity and I’m taking several more courses. Through Khorrino, I offer account and access reviews and scoped penetration tests for small businesses. Before this, I spent years in ecommerce operations, including almost three years at Fourthwall, a US creator-commerce platform. I work from Madrid (CET), in English and Spanish.</p>
+    <p class="about-p rv">I’m Miguel López. I’ve completed initial training in cybersecurity and I’m taking several more courses. Through Khorrino, I offer account and access reviews and scoped penetration tests for small businesses.</p>
+    <p class="about-note rv">Before security, I spent years in ecommerce operations, including almost three years at Fourthwall, a US creator-commerce platform, where I coordinated a team of three. That is why I start with stores: I know where the admin, the apps and the helpdesk meet, and where access piles up over time. I work from Madrid (CET), in English and Spanish.</p>
   </div>
 </section>
+
 <section class="close" id="contact" aria-labelledby="contact-h">
   <div class="wrap">
     <p class="label">Contact</p>
@@ -756,13 +978,50 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:none}
 <script>
 (function(){
   var root=document.documentElement,tb=document.getElementById('theme'),tl=document.getElementById('tt-l');
-  var mq=window.matchMedia?matchMedia('(prefers-color-scheme: dark)'):null;
-  function isDark(){var t=root.getAttribute('data-theme');if(t)return t==='dark';return !!(mq&&mq.matches)}
-  function sync(){tl.textContent=isDark()?'Light':'Dark'}
+  function isDark(){return root.getAttribute('data-theme')!=='light'}
+  function sync(){tl.textContent=isDark()?'Light':'Dark';var m=document.getElementById('tc');if(m)m.content=isDark()?'#141517':'#f7f6f2'}
   sync();
-  tb.addEventListener('click',function(){var n=isDark()?'light':'dark';root.setAttribute('data-theme',n);try{localStorage.setItem('ks-theme',n)}catch(e){}sync()});
-  if(mq){if(mq.addEventListener)mq.addEventListener('change',sync);else if(mq.addListener)mq.addListener(sync)}
-  var hd=document.querySelector('.hd');addEventListener('scroll',function(){hd.classList.toggle('sc',scrollY>8)},{passive:true});
+  tb.addEventListener('click',function(){var n=isDark()?'light':'dark';root.setAttribute('data-theme',n);try{localStorage.setItem('ks-theme-sec',n)}catch(e){}sync()});
+  var still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var hd=document.querySelector('.hd'),ct=document.getElementById('contact');
+  function onScroll(){
+    hd.classList.toggle('sc',scrollY>8);
+    var d=document.documentElement,max=Math.max(1,d.scrollHeight-innerHeight);
+    hd.style.setProperty('--sp',Math.min(1,scrollY/max).toFixed(4));
+    if(ct){var r=ct.getBoundingClientRect(),q=Math.min(1,Math.max(0,(innerHeight-r.top)/(innerHeight*0.7)));ct.style.setProperty('--v',(still?0:(1-q)*Math.min(140,innerWidth*0.12)).toFixed(1)+'px')}
+    words();
+  }
+  /* big line: words light up as the line crosses the middle of the screen */
+  var bl=document.querySelector('.bigline.lw'),ws=bl?[].slice.call(bl.querySelectorAll('.w')):[],rule=document.querySelector('.lw-sec .bigrule');
+  function words(){
+    if(!bl)return;
+    if(still){ws.forEach(function(w){w.classList.add('lit')});if(rule)rule.style.setProperty('--p',1);return}
+    var r=bl.getBoundingClientRect(),p=(innerHeight*0.85-r.top)/(innerHeight*0.55);p=Math.max(0,Math.min(1,p));
+    var n=Math.round(p*ws.length);ws.forEach(function(w,i){w.classList.toggle('lit',i<n)});
+    if(rule)rule.style.setProperty('--p',p.toFixed(3));
+  }
+  addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
+
+  /* example findings: three tabs */
+  var tabs=[].slice.call(document.querySelectorAll('#findings .ctabs button')),pans=[].slice.call(document.querySelectorAll('#findings .fpanel'));
+  pans.forEach(function(p,i){p.hidden=i!==0});
+  tabs.forEach(function(b){b.addEventListener('click',function(){
+    var k=b.getAttribute('data-f');
+    tabs.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+    pans.forEach(function(p){p.hidden=p.getAttribute('data-p')!==k});
+  })});
+
+  /* section joints and gentle reveal; everything stays visible without the observer */
+  var secEls=[].slice.call(document.querySelectorAll('.sec'));
+  if('IntersectionObserver' in window&&!still){
+    var so=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');so.unobserve(en.target)}})},{threshold:0});
+    secEls.forEach(function(el){so.observe(el)});
+    var vh=innerHeight,rv=[].slice.call(document.querySelectorAll('.rv')).filter(function(el){return el.getBoundingClientRect().top>vh*0.9});
+    root.classList.add('io');
+    var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{rootMargin:'0px 0px -6% 0px',threshold:0.01});
+    document.querySelectorAll('.rv').forEach(function(el){if(rv.indexOf(el)<0)el.classList.add('in');else io.observe(el)});
+    setTimeout(function(){rv.forEach(function(el){if(el.getBoundingClientRect().top<innerHeight)el.classList.add('in')})},1200);
+  }else secEls.forEach(function(el){el.classList.add('in')});
 })();
 </script>
 </body>
