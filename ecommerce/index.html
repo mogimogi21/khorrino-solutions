@@ -275,7 +275,7 @@ footer nav a:hover{color:var(--on-graphite)}
 .scenes [data-mode="swap"] [data-s].past{transform:translateY(-20px)}
 html:not(.scenes) .only-sc{display:none}
 html:not(.scenes) .stack{display:block}
-html:not(.scenes) .rules>li+li{margin-top:var(--s12)}
+html:not(.scenes) .rules:not(.rules4)>li+li{margin-top:var(--s12)}
 .hero-sc .stack{justify-items:center;align-items:center}
 .wrap.hero{padding-left:var(--gutter);padding-right:var(--gutter)}
 .scenes .hero{min-height:0;padding-top:0;padding-bottom:0;height:100%}
@@ -423,9 +423,9 @@ html:not(.scenes) .rules-sc .pin>.wrap{padding-top:0}
 
 /* menu: diamond button, full-screen sheet that opens as a growing diamond */
 @property --r{syntax:'<length>';inherits:false;initial-value:0px}
-.mb{background:none;border:0;cursor:pointer;font-family:var(--mono);font-size:12px;line-height:17px;letter-spacing:.06em;text-transform:uppercase;font-weight:500;color:var(--ink);min-height:44px;min-width:44px;padding:0 0 0 var(--s3);display:inline-flex;align-items:center;gap:10px}
+.mb{flex:none;background:none;border:0;cursor:pointer;font-family:var(--mono);font-size:12px;line-height:17px;letter-spacing:.06em;text-transform:uppercase;font-weight:500;color:var(--ink);min-height:44px;min-width:44px;padding:0 0 0 var(--s3);display:inline-flex;align-items:center;gap:10px}
 .mb svg{width:22px;height:22px;flex:none;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
-.mb:hover svg{transform:rotate(90deg)}
+.mb:hover svg{transform:rotate(90deg)}@media (max-width:360px){.top>.mb>span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.top>.mb{padding:0;justify-content:center}}
 .menu{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:var(--graphite);color:var(--on-graphite);overflow:auto}
 .menu::backdrop{background:transparent}
 .menu :focus-visible{outline-color:var(--gold)}
@@ -619,7 +619,9 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:none}
   .dy{padding-left:24px}
   .outc{margin:0}
   .mode{gap:0 var(--s4)}
-  .js .dctl{flex-direction:column;align-items:stretch}
+  .js .dctl{flex-direction:column;flex-wrap:nowrap;align-items:stretch}
+  .seg,.ctabs{min-width:0}
+  .seg button{min-width:0}
   .seg{display:flex}
   .seg button{flex:1}
   .ctr{justify-content:space-between}
@@ -983,7 +985,7 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:none}
   }
   function render(announce){
     var c=CASES[idx],v=c[view];
-    panel.innerHTML='<p class="sr-only">'+c.title+'</p>'+
+    panel.innerHTML='<h3 class="sr-only">'+c.title+'</h3>'+
       '<div class="stage">'+trace(v.trace)+card(v.card)+(view==='with'?'<div class="outc y"><span class="label">Outcome</span><p>'+v.outcome+'</p><span class="label chg">What I change</span><p>'+c.change+'</p></div>':'<div class="outc n"><span class="label">Outcome</span><p>'+v.outcome+'</p></div>')+'</div>';
     [].forEach.call(ctabs.children,function(b,i){b.setAttribute('aria-pressed',i===idx?'true':'false')});
     var at=ctabs.children[idx];if(at&&ctabs.scrollWidth>ctabs.clientWidth){var l=at.offsetLeft-ctabs.offsetLeft;if(l<ctabs.scrollLeft||l+at.offsetWidth>ctabs.scrollLeft+ctabs.clientWidth)ctabs.scrollLeft=l-16}
