@@ -341,6 +341,15 @@ html:not(.scenes) .rules-sc .pin>.wrap{padding-top:0}
 .cinfo dd{color:var(--on-graphite);font-size:17px}
 .cinfo a{color:var(--on-graphite);text-decoration-color:var(--on-graphite-muted)}
 .cinfo a:hover{color:var(--gold)}
+.hire{margin-top:var(--s12);padding-top:var(--s6);border-top:1px solid var(--graphite-line)}
+.close .hire>.label{margin-bottom:var(--s2)}
+.hire ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:var(--s4) var(--s12)}
+.hire a{display:inline-flex;align-items:center;gap:var(--s2);min-height:44px;font-size:17px;color:var(--on-graphite);text-decoration-color:var(--on-graphite-muted);text-underline-offset:4px}
+.hire a:hover{color:var(--gold);text-decoration-color:currentColor}
+.hire a svg{width:12px;height:12px;flex:none}
+.hire li p{font-size:15px;line-height:1.5;color:var(--on-graphite-muted);max-width:34ch}
+.hire .h-note{margin-top:var(--s6);font-size:15px;line-height:1.5;color:var(--on-graphite-muted);max-width:52ch}
+.hire+.cinfo{margin-top:var(--s8)}
 
 /* chat window (offer examples) */
 .chat{margin:var(--s6) 0;border:1px solid var(--line);border-radius:var(--r-md);background:var(--surface);overflow:hidden}
@@ -967,8 +976,17 @@ html:not(.js) #findings .ctabs{display:none}
     <h2 id="contact-h">Ask about a security <em class="s">review</em>.</h2>
     <p class="lead">Tell me what you run (store platform, apps, helpdesk or other systems) and what worries you. I’ll reply by email with the questions I need answered to propose a scope. Nothing is reviewed or tested until you approve it in writing.</p>
     <a class="mail" href="mailto:migue@khorrino.com?subject=Security%20review&amp;body=What%20you%20run%20(store%20platform%2C%20apps%2C%20helpdesk)%3A%0D%0A%0D%0AWhat%20worries%20you%3A%0D%0A%0D%0AWhen%20you%20would%20like%20it%20done%3A%0D%0A">migue@khorrino.com</a>
+    <div class="hire">
+      <p class="label">Other ways to hire me</p>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/milpz" rel="noopener">Message me on LinkedIn<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5"/></svg></a><p>The same conversation, if you prefer LinkedIn.</p></li>
+        <!-- Enable once the Upwork profile is set to Public (Settings > Profile settings > Visibility):
+        <li><a href="https://www.upwork.com/freelancers/~01da5d24b78cd3aa96" rel="noopener">Hire me on Upwork<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5"/></svg></a><p>If you already work with freelancers on Upwork.</p></li>
+        -->
+      </ul>
+      <p class="h-note">However you reach me, we can run the contract and payment through Upwork if you prefer.</p>
+    </div>
     <dl class="cinfo">
-      <div><dt class="label">LinkedIn</dt><dd><a href="https://www.linkedin.com/in/milpz" rel="noopener">linkedin.com/in/milpz</a></dd></div>
       <div><dt class="label">Based in</dt><dd>Madrid, Spain · CET</dd></div>
     </dl>
   </div>
