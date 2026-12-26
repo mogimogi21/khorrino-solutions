@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Khorrino Solutions · Cybersecurity for online stores and small businesses</title>
-<meta name="description" content="Cybersecurity tailored to online stores: access reviews of your store admin, apps and helpdesk, and scoped tests of what you control. Also for small businesses in any sector.">
+<title>Access reviews and penetration tests for online stores · Khorrino Solutions</title>
+<meta name="description" content="Miguel López (Khorrino Solutions, Spain) reviews who can access your store admin, apps and helpdesk, and runs scoped penetration tests for online stores and small businesses.">
 <meta name="theme-color" id="tc" content="#141517">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Khorrino Solutions · Cybersecurity for online stores and small businesses">
-<meta property="og:description" content="Cybersecurity tailored to online stores: access reviews of your store admin, apps and helpdesk, and scoped tests of what you control. Also for small businesses in any sector.">
+<meta property="og:title" content="Access reviews and penetration tests for online stores · Khorrino Solutions">
+<meta property="og:description" content="Miguel López (Khorrino Solutions, Spain) reviews who can access your store admin, apps and helpdesk, and runs scoped penetration tests for online stores and small businesses.">
 <meta property="og:url" content="https://khorrino.com/security/">
 <meta property="og:site_name" content="Khorrino Solutions">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://khorrino.com/assets/brand/khorrino-avatar.png">
-<meta property="og:image:alt" content="Khorrino Solutions KS monogram">
+<meta property="og:image" content="https://khorrino.com/assets/brand/khorrino-logo.png">
+<meta property="og:image:alt" content="Khorrino Solutions logo: a guardian dog walking on the KS monogram, under a gold arc">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://khorrino.com/security/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -341,6 +341,9 @@ html:not(.scenes) .rules-sc .pin>.wrap{padding-top:0}
 .cinfo dd{color:var(--on-graphite);font-size:17px}
 .cinfo a{color:var(--on-graphite);text-decoration-color:var(--on-graphite-muted)}
 .cinfo a:hover{color:var(--gold)}
+.close .wrap{position:relative}
+.close-logo{position:absolute;right:var(--gutter);top:0;width:clamp(200px,22vw,290px);height:auto;aspect-ratio:1}
+@media (max-width:900px){.close-logo{position:static;display:block;width:168px;margin:0 0 var(--s8) -8px}}
 .hire{margin-top:var(--s12);padding-top:var(--s6);border-top:1px solid var(--graphite-line)}
 .close .hire>.label{margin-bottom:var(--s2)}
 .hire ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:var(--s4) var(--s12)}
@@ -703,9 +706,6 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:none}
 .fd{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--s8);align-items:start;margin-top:var(--s8)}
 .fd-side .fit-p{font-size:18px}
 .fd-side .ctabs{margin-top:var(--s6)}
-.fd-steps{margin-top:var(--s8);border-top:1px solid var(--line)}
-.fd-steps li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:var(--s2);padding:var(--s3) 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--ink-muted)}
-.fd-steps .n{font-family:var(--mono);font-size:12px;line-height:24px;color:var(--gold-ink)}
 .fpanel[hidden]{display:none}
 .fpanel .tk{animation:msg .45s cubic-bezier(.2,.7,.2,1) both}
 .sev{display:inline-flex;align-items:center;gap:6px;min-height:22px;padding:0 var(--s2);border-radius:var(--r-sm);font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase}
@@ -728,13 +728,11 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:none}
 .rail.how li::before{transform:rotate(45deg);border-radius:0;border-color:var(--gold)}
 .io .rail.how li.rv.in::before{background:var(--gold);transition:background-color .4s ease .3s}
 
-.limits{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--s6);margin-top:var(--s12)}
-.limits>div{padding:var(--s6);border:1px solid var(--line);border-radius:var(--r-md);background:var(--surface-raised)}
-.limits .label{display:block;margin-bottom:var(--s3)}
-.limits ul li{position:relative;padding:var(--s1) 0 var(--s1) var(--s6);font-size:15px;line-height:1.5}
-.limits ul li::before{content:"";position:absolute;left:2px;top:.75em;width:7px;height:7px;transform:rotate(45deg);border:1px solid var(--gold)}
-.limits .no li::before{border-color:var(--line-strong)}
-.limits .no li{color:var(--ink-muted)}
+.qa{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s6) var(--s12);margin-top:var(--s12)}
+.qa>div{padding-top:var(--s4);border-top:1px solid var(--line)}
+.qa h3{font-size:18px;line-height:1.35;font-weight:500}
+.qa p{margin-top:var(--s2);font-size:16px;line-height:1.55;color:var(--ink-muted)}
+@media (max-width:760px){.qa{grid-template-columns:minmax(0,1fr)}}
 
 .top .lk{white-space:nowrap}
 .fd-h{font-size:12px;letter-spacing:.06em}
@@ -753,11 +751,10 @@ html:not(.js) #findings .ctabs{display:none}
   .yy p{display:none}
   .yy .k{font-size:10px;line-height:1.5}
   .yy .go .lg{display:none}
-  .limits{grid-template-columns:minmax(0,1fr)}
   .acc{font-size:13px}
 }
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfessionalService","@id":"https://khorrino.com/#org","name":"Khorrino Solutions","url":"https://khorrino.com/"},{"@type":"Service","@id":"https://khorrino.com/security/#service","name":"Cybersecurity for online stores and small businesses","serviceType":"Account and access reviews and scoped security testing","url":"https://khorrino.com/security/","provider":{"@id":"https://khorrino.com/#org"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://khorrino.com/#org","name":"Khorrino Solutions","url":"https://khorrino.com/","email":"migue@khorrino.com","founder":{"@id":"https://khorrino.com/#miguel"},"address":{"@type":"PostalAddress","addressLocality":"Ciudad Real","addressCountry":"ES"}},{"@type":"Person","@id":"https://khorrino.com/#miguel","name":"Miguel López","sameAs":["https://www.linkedin.com/in/milpz"]},{"@type":"Service","@id":"https://khorrino.com/security/#service","name":"Cybersecurity for online stores and small businesses","serviceType":"Account and access reviews and scoped penetration tests","description":"Account and access reviews and scoped penetration tests for online stores and small businesses.","url":"https://khorrino.com/security/","provider":{"@id":"https://khorrino.com/#org"}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -773,7 +770,7 @@ html:not(.js) #findings .ctabs{display:none}
   <div class="full">
     <p class="ey ld">Cybersecurity Services</p>
     <h1 id="h1" class="hl ld" style="--i:1">Find the gaps that put your store and your customers’ <em class="s">data</em> at risk.</h1>
-    <p class="who ld" style="--i:2">Cybersecurity tailored to online stores, and for small businesses in any sector. I check who can get in, what they can see, and test what you control.</p>
+    <p class="who ld" style="--i:2">I’m Miguel López, and Khorrino Solutions is my independent practice in Ciudad Real, Spain. I review who can access your store’s admin, apps and helpdesk, and run scoped penetration tests for online stores and small businesses.</p>
     <a class="btn ld" style="--i:3" href="#contact">Ask about a review<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5"/></svg></a>
     <a class="see ld" style="--i:3" href="#stores">See what I check<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M7 1v12M2 8l5 5 5-5"/></svg></a>
     <p class="desk ld" style="--i:4">Nothing is reviewed or tested until you approve the scope in writing.</p>
@@ -789,8 +786,8 @@ html:not(.js) #findings .ctabs{display:none}
     </div>
   </div>
   <nav class="yy" aria-label="Choose a cybersecurity service">
-    <a class="lt" href="#stores"><span class="n">01 · Specialized</span><h3><span>Online</span><span>stores</span></h3><span class="k">Shopify, WooCommerce and similar</span><p>Store admin, staff accounts, installed apps and the helpdesk: everyone and everything that can reach your customers’ data.</p><span class="go"><span class="t">See<span class="lg"> store security</span></span><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5"/></svg></span></a>
-    <a class="dk" href="#services"><span class="n">02 · Any sector</span><h3><span>Small</span><span>business</span></h3><span class="k">No online store needed</span><p>Email, cloud storage, shared drives and admin panels: who has access, and where the systems you choose can be broken into.</p><span class="go"><span class="t">See<span class="lg"> general security</span></span><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5"/></svg></span></a>
+    <a class="lt" href="#stores"><span class="n">01 · Specialized</span><h3><span>Online</span> <span>stores</span></h3><span class="k">Shopify, WooCommerce and similar</span><span class="go"><span class="t">See<span class="lg"> store security</span></span><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5"/></svg></span></a>
+    <a class="dk" href="#services"><span class="n">02 · Any sector</span><h3><span>Small</span> <span>business</span></h3><span class="k">No online store needed</span><span class="go"><span class="t">See<span class="lg"> general security</span></span><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5"/></svg></span></a>
   </nav>
 </section>
 
@@ -806,29 +803,23 @@ html:not(.js) #findings .ctabs{display:none}
     <div class="sec-h rv">
       <p class="label">For online stores</p>
       <h2 id="stores-h">Cybersecurity tailored to your store.</h2>
-      <p class="intro">A store holds customer names, addresses, emails and order history, and many people and tools can reach them: staff, former freelancers, installed apps, the helpdesk. Whatever your platform takes care of, deciding who has access and what your apps can read is up to you. That is what I review.</p>
+      <p class="intro">A store holds customer names, addresses and order history. Whatever your platform takes care of, who has access and what your apps can read is up to you.</p>
     </div>
     <ol class="rules rules4">
       <li class="rv" style="--d:0"><span class="n label">01 · Access</span><h3>Admin and staff</h3><p>Every staff and collaborator account: its role and permissions, whether two-step sign-in is required or in use, and whether people who have left can still get in.</p></li>
       <li class="rv" style="--d:1"><span class="n label">02 · Access</span><h3>Apps</h3><p>Each installed app and connected tool: what store data it can read or change, whether you still use it, and a note on whether to keep it.</p></li>
       <li class="rv" style="--d:2"><span class="n label">03 · Access</span><h3>Helpdesk</h3><p>Who can see customer conversations, addresses and order details in your helpdesk, inboxes and shared files, and who can refund or edit orders from there.</p></li>
-      <li class="rv" style="--d:3"><span class="n label">04 · Testing</span><h3>Tests</h3><p>Only on what you built or host yourself, such as custom apps, your own forms and integrations, within a written scope. Anything that could touch live orders is tested only on a test store, if you have one. I never test the store platform itself or apps you don’t own.</p></li>
+      <li class="rv" style="--d:3"><span class="n label">04 · Testing</span><h3>Tests</h3><p>Only on what you built or host yourself, such as custom apps, forms and integrations, within a written scope.</p></li>
     </ol>
 
     <div class="fd" id="findings">
       <div class="fd-side rv">
         <h3 class="label fd-h">What a finding looks like</h3>
-        <p class="fit-p" style="margin-top:var(--s3)">Every finding in the report names what it affects, how I verified it, how urgent it is and where you fix it.</p>
+        <p class="fit-p" style="margin-top:var(--s3)">Every finding in the report names what it affects, how I checked it, how urgent it is and where you fix it. Anything I could not confirm is marked as unconfirmed.</p>
         <div class="ctabs" role="group" aria-label="Example findings">
           <button type="button" aria-pressed="true" aria-controls="fp0" data-f="0"><span class="n mono">01</span>Staff access</button>
-          <button type="button" aria-pressed="false" aria-controls="fp1" data-f="1"><span class="n mono">02</span>App permissions</button>
-          <button type="button" aria-pressed="false" aria-controls="fp2" data-f="2"><span class="n mono">03</span>Helpdesk</button>
+          <button type="button" aria-pressed="false" aria-controls="fp1" data-f="1"><span class="n mono">02</span>Helpdesk</button>
         </div>
-        <ol class="fd-steps">
-          <li><span class="n">01</span><span>What it affects: the account, app or setting.</span></li>
-          <li><span class="n">02</span><span>How it was verified, or marked as unconfirmed.</span></li>
-          <li><span class="n">03</span><span>What to fix first, and where in your admin.</span></li>
-        </ol>
       </div>
       <div class="fd-main rv" aria-live="polite">
         <div class="fpanel" id="fp0" data-p="0">
@@ -845,33 +836,14 @@ html:not(.js) #findings .ctabs{display:none}
                   <tr class="flag"><td>Ex-freelancer</td><td>Staff · full access</td><td>94 days ago</td><td>Off</td></tr>
                 </tbody>
               </table>
-              <dl><dt>Verified by</dt><dd>Staff list reviewed with the owner, plus admin settings</dd><dt>Fix in</dt><dd>Settings › Users (Shopify) · Users (WordPress)</dd></dl>
+              <dl><dt>Checked by</dt><dd>Staff list reviewed with the owner, plus admin settings</dd><dt>Fix in</dt><dd>Settings › Users (Shopify) · Users (WordPress)</dd></dl>
               <div class="note"><span class="label">Next step</span>Remove the account, then require two-step sign-in for every staff member.</div>
             </div>
           </article>
         </div>
         <div class="fpanel" id="fp1" data-p="1">
           <article class="tk">
-            <div class="tk-bar mono"><span>Access review · Apps</span><span>Finding 02</span></div>
-            <div class="tk-in">
-              <div class="tk-id mono"><span class="sev md">Fix soon</span><span>Verified</span></div>
-              <h4>An app you stopped using can still read every customer and order.</h4>
-              <table class="acc">
-                <thead><tr><th>App</th><th>Can read</th><th>In use</th></tr></thead>
-                <tbody>
-                  <tr><td>Reviews app</td><td>Products, orders</td><td>Yes</td></tr>
-                  <tr><td>Shipping app</td><td>Orders, addresses</td><td>Yes</td></tr>
-                  <tr class="flag"><td>Old pop-up app</td><td>Customers, orders</td><td>No</td></tr>
-                </tbody>
-              </table>
-              <dl><dt>Verified by</dt><dd>App list and granted permissions in the admin</dd><dt>Fix in</dt><dd>Settings › Apps and sales channels (Shopify) · Plugins (WordPress)</dd></dl>
-              <div class="note"><span class="label">Next step</span>Uninstall it, and check whether it left code in your theme.</div>
-            </div>
-          </article>
-        </div>
-        <div class="fpanel" id="fp2" data-p="2">
-          <article class="tk">
-            <div class="tk-bar mono"><span>Access review · Helpdesk</span><span>Finding 03</span></div>
+            <div class="tk-bar mono"><span>Access review · Helpdesk</span><span>Finding 02</span></div>
             <div class="tk-in">
               <div class="tk-id mono"><span class="sev md">Fix soon</span><span>Unconfirmed</span></div>
               <h4>Agent role settings appear to let every agent issue refunds, not only the team lead.</h4>
@@ -883,7 +855,7 @@ html:not(.js) #findings .ctabs{display:none}
                   <tr><td>Temp agent</td><td>Assigned tickets</td><td>No</td></tr>
                 </tbody>
               </table>
-              <dl><dt>Verified by</dt><dd>Role settings read; not tested with an agent account</dd><dt>Fix in</dt><dd>Helpdesk › Roles, and the store integration settings</dd></dl>
+              <dl><dt>Checked by</dt><dd>Role settings read; not tested with an agent account</dd><dt>Fix in</dt><dd>Helpdesk › Roles, and the store integration settings</dd></dl>
               <div class="note"><span class="label">Next step</span>Confirm with an agent login, then limit refunds to the lead role.</div>
             </div>
           </article>
@@ -898,14 +870,14 @@ html:not(.js) #findings .ctabs{display:none}
   <div class="wrap">
     <div class="sec-h rv">
       <p class="label">For any small business</p>
-      <h2 id="services-h">General cybersecurity.</h2>
-      <p class="intro">Not an online store? I help small businesses in any sector review who has access to their systems and find security weaknesses through scoped testing. It is hired on its own, separate from Customer Service.</p>
+      <h2 id="services-h">Access review or penetration test?</h2>
+      <p class="intro">Both are open to any sector, with no online store needed. Start with an access review if you are not sure who can get in. Choose a test if you want a website, login or form checked.</p>
     </div>
     <div class="duo svc2">
       <article class="card rv">
         <span class="label">Service 01</span>
         <h3>Account &amp; Access Reviews</h3>
-        <p>A review of the accounts, roles and permissions in the systems you choose: who has access, to what, and whether that access still makes sense.</p>
+        <p>An access review checks who can sign in to your systems, what each account can see or change, and whether that access is still needed.</p>
         <div class="ex"><span class="label">What I look at</span><ul>
           <li><p>Email, cloud storage and shared drives</p></li>
           <li><p>Admin panels and business tools</p></li>
@@ -917,14 +889,12 @@ html:not(.js) #findings .ctabs{display:none}
       <article class="card rv">
         <span class="label">Service 02</span>
         <h3>Basic Penetration Testing</h3>
-        <p>Tests on the systems you choose, within a scope agreed in writing before anything starts: what is included, what is tested, when, and what is off limits.</p>
+        <p>A penetration test is an authorized attempt to find and confirm weaknesses in systems you own or can authorize. Mine are basic and limited to a scope agreed in writing.</p>
         <div class="ex"><span class="label">A common starting point</span><ul>
           <li><p>Your website and what faces the internet</p></li>
           <li><p>Login pages and forms you run</p></li>
-          <li><p>Only systems you own or can authorize</p></li>
-          <li><p>Dates and limits agreed in writing</p></li>
         </ul></div>
-        <p class="foot-n">You get the findings I could verify, ranked by what to fix first.</p>
+        <p class="foot-n">You get the findings ranked by what to fix first, with anything unconfirmed marked.</p>
       </article>
     </div>
   </div>
@@ -940,21 +910,12 @@ html:not(.js) #findings .ctabs{display:none}
       <li class="rv"><h3>Scope</h3><p>You tell me what you run. I propose what to review and test, what is off limits, and when. Nothing starts until you approve it in writing.</p></li>
       <li class="rv"><h3>Access</h3><p>A staff or collaborator account with only the permissions the review needs. Where only the owner can see a setting, we check it together. No owner login, no shared passwords.</p></li>
       <li class="rv"><h3>Review</h3><p>I go through accounts, apps and settings, and run the agreed tests. Anything serious, I tell you by email without waiting for the report.</p></li>
-      <li class="rv"><h3>Report</h3><p>Verified findings, what to fix first and next steps, and I answer your questions about the report by email.</p></li>
+      <li class="rv"><h3>Report</h3><p>Findings, what to fix first and next steps, and I answer your questions about the report by email.</p></li>
     </ol>
-    <div class="limits">
-      <div class="rv"><span class="label">Always</span><ul>
-        <li>A written scope you approve first</li>
-        <li>Only systems you own or can authorize</li>
-        <li>Anything that could touch live orders tested only on a test store, if you have one; otherwise it stays out of scope</li>
-        <li>Unconfirmed findings marked as unconfirmed</li>
-      </ul></div>
-      <div class="rv no"><span class="label">Never</span><ul>
-        <li>Testing the store platform itself or apps you don’t own</li>
-        <li>Your owner login or shared passwords</li>
-        <li>A promise that you can never be attacked</li>
-        <li>A formal PCI or compliance assessment</li>
-      </ul></div>
+    <div class="qa">
+      <div class="rv"><h3>Do you test the store platform itself?</h3><p>No. I test only systems you own or can authorize. The store platform and apps you don’t own are out of scope.</p></div>
+      <div class="rv"><h3>Can testing affect live orders?</h3><p>Anything that could touch live orders is tested only on a test store. If you don’t have one, it stays out of scope.</p></div>
+      <div class="rv"><h3>Is this a PCI or compliance assessment?</h3><p>No. It is not a formal PCI or compliance assessment, and it is not a promise that you can never be attacked.</p></div>
     </div>
   </div>
 </section>
@@ -965,21 +926,22 @@ html:not(.js) #findings .ctabs{display:none}
       <p class="label">About</p>
       <h2 id="about-h">Security from someone who knows how stores run.</h2>
     </div>
-    <p class="about-p rv">I’m Miguel López. I’ve completed initial training in cybersecurity and I’m taking several more courses. Through Khorrino, I offer account and access reviews and scoped penetration tests for small businesses.</p>
-    <p class="about-note rv">Before security, I spent years in ecommerce operations, including almost three years at Fourthwall, a US creator-commerce platform, where I coordinated a team of three. That is why I start with stores: I know where the admin, the apps and the helpdesk meet, and where access piles up over time. I work from Ciudad Real, Spain (CET), in English and Spanish.</p>
+    <p class="about-p rv">I’m Miguel López. I’ve completed initial training in cybersecurity and I’m taking several more courses.</p>
+    <p class="about-note rv">Before security, I spent years in ecommerce operations, including almost three years at Fourthwall, a US creator-commerce platform, where I coordinated a team of three. That is why I start with stores: I know where access piles up. I work from Ciudad Real, Spain (CET), in English and Spanish.</p>
   </div>
 </section>
 
 <section class="close" id="contact" aria-labelledby="contact-h">
   <div class="wrap">
+    <img class="close-logo" src="/assets/brand/khorrino-logo-light.svg" width="290" height="290" alt="Khorrino Solutions logo: a guardian dog walking on the letters KS" loading="lazy">
     <p class="label">Contact</p>
     <h2 id="contact-h">Ask about a security <em class="s">review</em>.</h2>
-    <p class="lead">Tell me what you run (store platform, apps, helpdesk or other systems) and what worries you. I’ll reply by email with the questions I need answered to propose a scope. Nothing is reviewed or tested until you approve it in writing.</p>
+    <p class="lead">Tell me what you run and what worries you. I’ll reply by email with the questions I need answered to propose a scope.</p>
     <a class="mail" href="mailto:migue@khorrino.com?subject=Security%20review&amp;body=What%20you%20run%20(store%20platform%2C%20apps%2C%20helpdesk)%3A%0D%0A%0D%0AWhat%20worries%20you%3A%0D%0A%0D%0AWhen%20you%20would%20like%20it%20done%3A%0D%0A">migue@khorrino.com</a>
     <div class="hire">
       <p class="label">Other ways to hire me</p>
       <ul>
-        <li><a href="https://www.linkedin.com/in/milpz" rel="noopener">Message me on LinkedIn<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5"/></svg></a><p>The same conversation, if you prefer LinkedIn.</p></li>
+        <li><a href="https://www.linkedin.com/in/milpz" rel="noopener">Message me on LinkedIn<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5"/></svg></a></li>
         <!-- Enable once the Upwork profile is set to Public (Settings > Profile settings > Visibility):
         <li><a href="https://www.upwork.com/freelancers/~01da5d24b78cd3aa96" rel="noopener">Hire me on Upwork<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5"/></svg></a><p>If you already work with freelancers on Upwork.</p></li>
         -->
@@ -1025,7 +987,7 @@ html:not(.js) #findings .ctabs{display:none}
   }
   addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
 
-  /* example findings: three tabs */
+  /* example findings: two tabs */
   var tabs=[].slice.call(document.querySelectorAll('#findings .ctabs button')),pans=[].slice.call(document.querySelectorAll('#findings .fpanel'));
   pans.forEach(function(p,i){p.hidden=i!==0});
   tabs.forEach(function(b){b.addEventListener('click',function(){

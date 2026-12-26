@@ -14,8 +14,8 @@
 <meta property="og:url" content="https://khorrino.com/">
 <meta property="og:site_name" content="Khorrino Solutions">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://khorrino.com/assets/brand/khorrino-avatar.png">
-<meta property="og:image:alt" content="Khorrino Solutions KS monogram">
+<meta property="og:image" content="https://khorrino.com/assets/brand/khorrino-logo.png">
+<meta property="og:image:alt" content="Khorrino Solutions logo: a guardian dog walking on the KS monogram, under a gold arc">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://khorrino.com/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -660,7 +660,11 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:none}
 @media (max-width:720px){.paths,.svc-l{grid-template-columns:1fr}.gate{min-height:0;padding-top:var(--s12);padding-bottom:var(--s12)}}
 
 /* split intro: two halves, one door each */
-.intro{display:flex;min-height:calc(100svh - 73px);box-sizing:border-box;border-top:1px solid var(--line)}
+#main{display:flex;flex-direction:column;overflow-x:clip;min-height:calc(100svh - 73px)}
+.intro{display:flex;flex:1 0 auto;box-sizing:border-box;border-top:1px solid var(--line)}
+.who-line img{width:96px;height:96px;flex:none;border-radius:var(--r-md)}
+.who-line p{max-width:60ch}
+.who-line{display:flex;align-items:center;gap:var(--s6);padding:var(--s4) clamp(24px,6vw,96px);border-top:1px solid var(--line);font-size:14px;line-height:1.5;color:var(--ink-muted)}
 .half{position:relative;flex:1 1 0;min-width:0;display:flex;flex-direction:column;justify-content:flex-start;padding:clamp(48px,12vh,144px) clamp(24px,6vw,96px) var(--s16);text-decoration:none;transition:flex-grow .7s cubic-bezier(.2,.7,.2,1)}
 .half:hover,.half:focus-visible{flex-grow:1.35}
 .half:focus-visible{outline-offset:-6px}
@@ -692,7 +696,6 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:none}
   @keyframes gem{from{transform:rotate(45deg) scale(0)}to{transform:rotate(45deg) scale(1)}}
 }
 @media (max-width:720px){
-  .intro{min-height:calc(100svh - 73px)}
   .half{padding:var(--s12) var(--s4) var(--s8);justify-content:center}
   .half:hover,.half:focus-visible{flex-grow:1}
   .half h2{margin-top:var(--s3);font-size:clamp(26px,8.4vw,40px);letter-spacing:-.045em}
@@ -703,7 +706,7 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:none}
   .half .aside{position:static;margin-top:var(--s4);font-size:12px;line-height:1.45}
 }
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://khorrino.com/#website","url":"https://khorrino.com/","name":"Khorrino Solutions","publisher":{"@id":"https://khorrino.com/#org"}},{"@type":"ProfessionalService","@id":"https://khorrino.com/#org","name":"Khorrino Solutions","url":"https://khorrino.com/","logo":"https://khorrino.com/assets/brand/khorrino-avatar.png","image":"https://khorrino.com/assets/brand/khorrino-avatar.png","email":"migue@khorrino.com","description":"Customer service operations and cybersecurity reviews for online stores and small businesses.","founder":{"@id":"https://khorrino.com/#miguel"},"address":{"@type":"PostalAddress","addressLocality":"Ciudad Real","addressCountry":"ES"}},{"@type":"Person","@id":"https://khorrino.com/#miguel","name":"Miguel López","worksFor":{"@id":"https://khorrino.com/#org"},"sameAs":["https://www.linkedin.com/in/milpz"],"knowsLanguage":["en","es"]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://khorrino.com/#website","url":"https://khorrino.com/","name":"Khorrino Solutions","publisher":{"@id":"https://khorrino.com/#org"}},{"@type":"Organization","@id":"https://khorrino.com/#org","name":"Khorrino Solutions","url":"https://khorrino.com/","logo":"https://khorrino.com/assets/brand/khorrino-logo.png","image":"https://khorrino.com/assets/brand/khorrino-logo.png","email":"migue@khorrino.com","description":"Customer service operations and cybersecurity reviews for online stores and small businesses.","founder":{"@id":"https://khorrino.com/#miguel"},"address":{"@type":"PostalAddress","addressLocality":"Ciudad Real","addressCountry":"ES"}},{"@type":"Person","@id":"https://khorrino.com/#miguel","name":"Miguel López","worksFor":{"@id":"https://khorrino.com/#org"},"sameAs":["https://www.linkedin.com/in/milpz"],"knowsLanguage":["en","es"]}]}</script>
 </head>
 <body>
 <header class="hd" id="top"><div class="wrap top">
@@ -715,9 +718,10 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:none}
 <main id="main">
 <h1 class="sr-only">Khorrino Solutions: Customer Service and Cybersecurity. Two services, each hired on its own.</h1>
 <nav class="intro" aria-label="Choose a service">
-  <a class="half h-cs" href="/ecommerce/"><span class="n">01</span><h2><span>Customer</span><span>Service</span></h2><span class="k">E-commerce support &amp; operations</span><p>For online stores. I improve order tracking, returns and exchanges, and make sure cases don’t get lost between the bot and the team, inside the helpdesk you already use.</p><span class="go"><span class="t">Enter<span class="lg"> Customer Service</span></span><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5"/></svg></span></a>
+  <a class="half h-cs" href="/ecommerce/"><span class="n">01</span><h2><span>Customer</span> <span>Service</span></h2><span class="k">E-commerce support &amp; operations</span><p>For online stores. I improve order tracking, returns and exchanges, and make sure cases don’t get lost between the bot and the team, inside the helpdesk you already use.</p><span class="go"><span class="t">Enter<span class="lg"> Customer Service</span></span><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5"/></svg></span></a>
   <a class="half h-cy" href="/security/"><span class="n">02</span><h2><span>Cyber</span><span>security</span></h2><span class="k">Specialized in online stores</span><p>Cybersecurity tailored to your store: who can reach your admin, apps and customer data, and scoped tests on what you control.</p><span class="go"><span class="t">Enter<span class="lg"> Cybersecurity</span></span><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5"/></svg></span><span class="aside">You don’t need an online store to hire it.</span></a>
 </nav>
+<div class="who-line"><img src="/assets/brand/khorrino-logo-dark.svg" width="96" height="96" alt="Khorrino Solutions logo: a guardian dog walking on the letters KS"><p>Khorrino Solutions is Miguel López, an independent specialist in Ciudad Real, Spain, working in English and Spanish.</p></div>
 </main>
 <script>
 (function(){
